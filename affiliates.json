@@ -18,6 +18,30 @@
       "name": "Systeme.io",
       "link_template": "https://systeme.io/?sa=sa00453121549b7e127db7a50582dde596937874e9",
       "label": "Try All-in-One Platform"
+    },
+    {
+      "keyword": "youtube",
+      "name": "VidIQ",
+      "link_template": "https://vidiq.com/FuturetechAI",
+      "label": "Grow Your YouTube Channel with VidIQ"
+    },
+    {
+      "keyword": "video seo",
+      "name": "VidIQ",
+      "link_template": "https://vidiq.com/FuturetechAI",
+      "label": "Optimize Your Videos with VidIQ"
+    },
+    {
+      "keyword": "voice",
+      "name": "ElevenLabs",
+      "link_template": "https://try.elevenlabs.io/5xzncktwaquj",
+      "label": "Generate AI Voiceovers with ElevenLabs"
+    },
+    {
+      "keyword": "text to speech",
+      "name": "ElevenLabs",
+      "link_template": "https://try.elevenlabs.io/5xzncktwaquj",
+      "label": "Try ElevenLabs AI Voices"
     }
   ],
   "recurring": [
