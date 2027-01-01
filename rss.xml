@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>AI Tools Curated — new resources</title>
+<link rel="alternate" href="ramcruise1000.github.io/rss.xml"/>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<author><name>AI Tools Curated</name></author>
+<entry>
+<title>Agent frameworks</title>
+<link rel="alternate" href="#agent-frameworks"/>
+<id>#agent-frameworks</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>· Personal &amp; general-purpose agents · OpenClaw ecosystem · Agent skills, plugins &amp; MCP · Agent infrastructure &amp; testing · Workflow automation · Browser &amp; web ag...</summary>
+</entry>
+<entry>
+<title>CONTRIBUTING.md</title>
+<link rel="alternate" href="../../CONTRIBUTING.md"/>
+<id>../../CONTRIBUTING.md</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>— especially &#34;What belongs here&#34;.</summary>
+</entry>
+<entry>
+<title>`AI_GRAVEYARD.md`</title>
+<link rel="alternate" href="AI_GRAVEYARD.md"/>
+<id>AI_GRAVEYARD.md</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>with a short note on what happened and when, instead of deleting it.</summary>
+</entry>
+<entry>
+<title>contribution guidelines</title>
+<link rel="alternate" href="CONTRIBUTING.md"/>
+<id>CONTRIBUTING.md</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>have the full rules; the short version:.</summary>
+</entry>
+<entry>
+<title>1X NEO</title>
+<link rel="alternate" href="https://www.1x.tech/discover/neo-home-robot"/>
+<id>https://www.1x.tech/discover/neo-home-robot</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Humanoid home robot from 1X sold by early-access order or subscription; a remote human operator can step in for tasks it cannot do alone.</summary>
+</entry>
+<entry>
+<title>Acapela Group</title>
+<link rel="alternate" href="https://www.acapela-group.com"/>
+<id>https://www.acapela-group.com</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Provides text-to-speech voices and personal voice banking for assistive, transport and embedded uses.</summary>
+</entry>
+<entry>
+<title>AceTagGen</title>
+<link rel="alternate" href="https://acetaggen.com"/>
+<id>https://acetaggen.com</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Prompt builder for Suno that assembles style tags for mood, genre, instruments and effects within the length limit.</summary>
+</entry>
+<entry>
+<title>Adapt or Die</title>
+<link rel="alternate" href="https://adaptordie.io"/>
+<id>https://adaptordie.io</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Independent editorial site covering agentic commerce and AI agents in e-commerce.</summary>
+</entry>
+<entry>
+<title>TouchRetouch</title>
+<link rel="alternate" href="https://www.adva-soft.com/touchretouch/"/>
+<id>https://www.adva-soft.com/touchretouch/</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Mobile app for removing unwanted objects, lines and blemishes from photos.</summary>
+</entry>
+<entry>
+<title>AgentReady</title>
+<link rel="alternate" href="https://agentready.site"/>
+<id>https://agentready.site</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Scores a website&#39;s readiness for AI agents and crawlers, checking llms.txt, schema markup, bot access and related signals.</summary>
+</entry>
+<entry>
+<title>AGENTS.md</title>
+<link rel="alternate" href="https://agents.md"/>
+<id>https://agents.md</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Open convention for a repository file that gives coding agents project-specific instructions. `open source`.</summary>
+</entry>
+<entry>
+<title>AgiBot</title>
+<link rel="alternate" href="https://agibot.com"/>
+<id>https://agibot.com</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Chinese maker of humanoid robots for industrial, service and entertainment use, and one of the largest humanoid vendors by shipments.</summary>
+</entry>
+<entry>
+<title>Agility Robotics Digit</title>
+<link rel="alternate" href="https://www.agilityrobotics.com"/>
+<id>https://www.agilityrobotics.com</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Bipedal humanoid robot deployed in warehouses and factories for tasks such as moving totes.</summary>
+</entry>
+<entry>
+<title>AI Gahaku</title>
+<link rel="alternate" href="https://ai-art.tokyo/en"/>
+<id>https://ai-art.tokyo/en</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Turns portrait photos into paintings in the styles of classical and modern masters.</summary>
+</entry>
+<entry>
+<title>AI SDK</title>
+<link rel="alternate" href="https://ai-sdk.dev"/>
+<id>https://ai-sdk.dev</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Open-source TypeScript toolkit for building AI applications and agents with a unified API across model providers. `open source`.</summary>
+</entry>
+<entry>
+<title>AIWatch</title>
+<link rel="alternate" href="https://ai-watch.dev"/>
+<id>https://ai-watch.dev</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Status dashboard tracking uptime and incidents across major AI services, with webhook alerts.</summary>
+</entry>
+<entry>
+<title>Microsoft Foundry</title>
+<link rel="alternate" href="https://ai.azure.com"/>
+<id>https://ai.azure.com</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Microsoft&#39;s platform for building AI applications and agents with models from OpenAI, Anthropic, Meta, Microsoft and others.</summary>
+</entry>
+<entry>
+<title>Google AI</title>
+<link rel="alternate" href="https://ai.google"/>
+<id>https://ai.google</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Google&#39;s hub for its AI models, products, research and responsible-AI principles.</summary>
+</entry>
+<entry>
+<title>Google AI Education</title>
+<link rel="alternate" href="https://ai.google/education/"/>
+<id>https://ai.google/education/</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Google&#39;s collection of learning resources and courses about AI.</summary>
+</entry>
+<entry>
+<title>Pydantic AI</title>
+<link rel="alternate" href="https://ai.pydantic.dev"/>
+<id>https://ai.pydantic.dev</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Type-safe Python agent framework from the Pydantic team with structured outputs and support for many model providers. `open source`.</summary>
+</entry>
+<entry>
+<title>AI Art ES</title>
+<link rel="alternate" href="https://aiartes.com/reference"/>
+<id>https://aiartes.com/reference</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Reference pages of AI art styles and example outputs for prompt writing.</summary>
+</entry>
+<entry>
+<title>Aider</title>
+<link rel="alternate" href="https://aider.chat"/>
+<id>https://aider.chat</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Open-source command-line pair programmer that edits files in a local Git repository and commits its changes. `open source`.</summary>
+</entry>
+<entry>
+<title>AI Dev Jobs</title>
+<link rel="alternate" href="https://aidevboard.com"/>
+<id>https://aidevboard.com</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Job board for AI and ML engineering roles with a REST API and MCP server for agents.</summary>
+</entry>
+<entry>
+<title>AI Dictation</title>
+<link rel="alternate" href="https://aidictation.com"/>
+<id>https://aidictation.com</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Voice-to-text app for macOS, Windows, iOS and Android with offline recognition on supported devices and optional cloud cleanup.</summary>
+</entry>
+<entry>
+<title>AI Engineer Pack</title>
+<link rel="alternate" href="https://www.aiengineerpack.com"/>
+<id>https://www.aiengineerpack.com</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>ElevenLabs-run bundle of credits and trials from AI developer-tool companies for people building AI projects.</summary>
+</entry>
+<entry>
+<title>AI for Biz</title>
+<link rel="alternate" href="https://aiforbiz.co"/>
+<id>https://aiforbiz.co</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Suggests possible AI use cases for a business based on a short description of it.</summary>
+</entry>
+<entry>
+<title>AI for Database</title>
+<link rel="alternate" href="https://aifordatabase.com"/>
+<id>https://aifordatabase.com</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Lets you query a connected database in plain English and build dashboards and alerts from the results.</summary>
+</entry>
+<entry>
+<title>Artificial Intelligence: A Modern Approach</title>
+<link rel="alternate" href="https://aima.cs.berkeley.edu"/>
+<id>https://aima.cs.berkeley.edu</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Stuart Russell, Peter Norvig — Standard university textbook surveying the whole field of artificial intelligence.</summary>
+</entry>
+<entry>
+<title>AI Mastering</title>
+<link rel="alternate" href="https://aimastering.com"/>
+<id>https://aimastering.com</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Automated online audio mastering service with an API and an open-source mastering algorithm.</summary>
+</entry>
+<entry>
+<title>aimatchpro</title>
+<link rel="alternate" href="https://aimatch.pro"/>
+<id>https://aimatch.pro</id>
+<updated>2027-01-01T14:27:20.278528+00:00Z</updated>
+<summary>Directory website for searching and discovering AI tools.</summary>
+</entry>
+</feed>

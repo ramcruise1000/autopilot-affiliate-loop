@@ -1,0 +1,3616 @@
+{
+ "meta": {
+  "generated_at": "2027-01-01T14:27:20.158575Z",
+  "sources": [
+   {
+    "owner": "eudk",
+    "repo": "awesome-ai-tools",
+    "branch": "main",
+    "type": "github",
+    "license": "cc0-1.0",
+    "topics": []
+   }
+  ],
+  "offers_loaded": 7
+ },
+ "entries": [
+  {
+   "title": "Agent frameworks",
+   "url": "#agent-frameworks",
+   "description": "\u00b7 Personal & general-purpose agents \u00b7 OpenClaw ecosystem \u00b7 Agent skills, plugins & MCP \u00b7 Agent infrastructure & testing \u00b7 Workflow automation \u00b7 Browser & web agents",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "#agent-frameworks",
+    "label": "Visit official site"
+   },
+   "slug": "agent-frameworks"
+  },
+  {
+   "title": "CONTRIBUTING.md",
+   "url": "../../CONTRIBUTING.md",
+   "description": "\u2014 especially \"What belongs here\".",
+   "affiliate": {
+    "program": null,
+    "offer_url": "../../CONTRIBUTING.md",
+    "label": "Visit official site"
+   },
+   "slug": "contributing-md"
+  },
+  {
+   "title": "`AI_GRAVEYARD.md`",
+   "url": "AI_GRAVEYARD.md",
+   "description": "with a short note on what happened and when, instead of deleting it.",
+   "category": "Fixing or removing entries",
+   "affiliate": {
+    "program": null,
+    "offer_url": "AI_GRAVEYARD.md",
+    "label": "Visit official site"
+   },
+   "slug": "ai-graveyard-md"
+  },
+  {
+   "title": "contribution guidelines",
+   "url": "CONTRIBUTING.md",
+   "description": "have the full rules; the short version:",
+   "category": "Contributing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "CONTRIBUTING.md",
+    "label": "Visit official site"
+   },
+   "slug": "contribution-guidelines"
+  },
+  {
+   "title": "1X NEO",
+   "url": "https://www.1x.tech/discover/neo-home-robot",
+   "description": "Humanoid home robot from 1X sold by early-access order or subscription; a remote human operator can step in for tasks it cannot do alone.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.1x.tech/discover/neo-home-robot",
+    "label": "Visit official site"
+   },
+   "slug": "1x-neo"
+  },
+  {
+   "title": "Acapela Group",
+   "url": "https://www.acapela-group.com",
+   "description": "Provides text-to-speech voices and personal voice banking for assistive, transport and embedded uses.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "acapela-group"
+  },
+  {
+   "title": "AceTagGen",
+   "url": "https://acetaggen.com",
+   "description": "Prompt builder for Suno that assembles style tags for mood, genre, instruments and effects within the length limit.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "acetaggen"
+  },
+  {
+   "title": "Adapt or Die",
+   "url": "https://adaptordie.io",
+   "description": "Independent editorial site covering agentic commerce and AI agents in e-commerce.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://adaptordie.io",
+    "label": "Visit official site"
+   },
+   "slug": "adapt-or-die"
+  },
+  {
+   "title": "TouchRetouch",
+   "url": "https://www.adva-soft.com/touchretouch/",
+   "description": "Mobile app for removing unwanted objects, lines and blemishes from photos.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.adva-soft.com/touchretouch/",
+    "label": "Visit official site"
+   },
+   "slug": "touchretouch"
+  },
+  {
+   "title": "AgentReady",
+   "url": "https://agentready.site",
+   "description": "Scores a website's readiness for AI agents and crawlers, checking llms.txt, schema markup, bot access and related signals.",
+   "category": "Writing & Content",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://agentready.site",
+    "label": "Visit official site"
+   },
+   "slug": "agentready"
+  },
+  {
+   "title": "AGENTS.md",
+   "url": "https://agents.md",
+   "description": "Open convention for a repository file that gives coding agents project-specific instructions. `open source`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://agents.md",
+    "label": "Visit official site"
+   },
+   "slug": "agents-md"
+  },
+  {
+   "title": "AgiBot",
+   "url": "https://agibot.com",
+   "description": "Chinese maker of humanoid robots for industrial, service and entertainment use, and one of the largest humanoid vendors by shipments.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://agibot.com",
+    "label": "Visit official site"
+   },
+   "slug": "agibot"
+  },
+  {
+   "title": "Agility Robotics Digit",
+   "url": "https://www.agilityrobotics.com",
+   "description": "Bipedal humanoid robot deployed in warehouses and factories for tasks such as moving totes.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.agilityrobotics.com",
+    "label": "Visit official site"
+   },
+   "slug": "agility-robotics-digit"
+  },
+  {
+   "title": "AI Gahaku",
+   "url": "https://ai-art.tokyo/en",
+   "description": "Turns portrait photos into paintings in the styles of classical and modern masters.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ai-art.tokyo/en",
+    "label": "Visit official site"
+   },
+   "slug": "ai-gahaku"
+  },
+  {
+   "title": "AI SDK",
+   "url": "https://ai-sdk.dev",
+   "description": "Open-source TypeScript toolkit for building AI applications and agents with a unified API across model providers. `open source`",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ai-sdk.dev",
+    "label": "Visit official site"
+   },
+   "slug": "ai-sdk"
+  },
+  {
+   "title": "AIWatch",
+   "url": "https://ai-watch.dev",
+   "description": "Status dashboard tracking uptime and incidents across major AI services, with webhook alerts.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ai-watch.dev",
+    "label": "Visit official site"
+   },
+   "slug": "aiwatch"
+  },
+  {
+   "title": "Microsoft Foundry",
+   "url": "https://ai.azure.com",
+   "description": "Microsoft's platform for building AI applications and agents with models from OpenAI, Anthropic, Meta, Microsoft and others.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ai.azure.com",
+    "label": "Visit official site"
+   },
+   "slug": "microsoft-foundry"
+  },
+  {
+   "title": "Google AI",
+   "url": "https://ai.google",
+   "description": "Google's hub for its AI models, products, research and responsible-AI principles.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ai.google",
+    "label": "Visit official site"
+   },
+   "slug": "google-ai"
+  },
+  {
+   "title": "Google AI Education",
+   "url": "https://ai.google/education/",
+   "description": "Google's collection of learning resources and courses about AI.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ai.google/education/",
+    "label": "Visit official site"
+   },
+   "slug": "google-ai-education"
+  },
+  {
+   "title": "Pydantic AI",
+   "url": "https://ai.pydantic.dev",
+   "description": "Type-safe Python agent framework from the Pydantic team with structured outputs and support for many model providers. `open source`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ai.pydantic.dev",
+    "label": "Visit official site"
+   },
+   "slug": "pydantic-ai"
+  },
+  {
+   "title": "AI Art ES",
+   "url": "https://aiartes.com/reference",
+   "description": "Reference pages of AI art styles and example outputs for prompt writing.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aiartes.com/reference",
+    "label": "Visit official site"
+   },
+   "slug": "ai-art-es"
+  },
+  {
+   "title": "Aider",
+   "url": "https://aider.chat",
+   "description": "Open-source command-line pair programmer that edits files in a local Git repository and commits its changes. `open source`",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aider.chat",
+    "label": "Visit official site"
+   },
+   "slug": "aider"
+  },
+  {
+   "title": "AI Dev Jobs",
+   "url": "https://aidevboard.com",
+   "description": "Job board for AI and ML engineering roles with a REST API and MCP server for agents.",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aidevboard.com",
+    "label": "Visit official site"
+   },
+   "slug": "ai-dev-jobs"
+  },
+  {
+   "title": "AI Dictation",
+   "url": "https://aidictation.com",
+   "description": "Voice-to-text app for macOS, Windows, iOS and Android with offline recognition on supported devices and optional cloud cleanup.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "ai-dictation"
+  },
+  {
+   "title": "AI Engineer Pack",
+   "url": "https://www.aiengineerpack.com",
+   "description": "ElevenLabs-run bundle of credits and trials from AI developer-tool companies for people building AI projects.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.aiengineerpack.com",
+    "label": "Visit official site"
+   },
+   "slug": "ai-engineer-pack"
+  },
+  {
+   "title": "AI for Biz",
+   "url": "https://aiforbiz.co",
+   "description": "Suggests possible AI use cases for a business based on a short description of it.",
+   "category": "Specialized & Industry Tools",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aiforbiz.co",
+    "label": "Visit official site"
+   },
+   "slug": "ai-for-biz"
+  },
+  {
+   "title": "AI for Database",
+   "url": "https://aifordatabase.com",
+   "description": "Lets you query a connected database in plain English and build dashboards and alerts from the results.",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aifordatabase.com",
+    "label": "Visit official site"
+   },
+   "slug": "ai-for-database"
+  },
+  {
+   "title": "Artificial Intelligence: A Modern Approach",
+   "url": "https://aima.cs.berkeley.edu",
+   "description": "Stuart Russell, Peter Norvig \u2014 Standard university textbook surveying the whole field of artificial intelligence.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aima.cs.berkeley.edu",
+    "label": "Visit official site"
+   },
+   "slug": "artificial-intelligence-a-modern-approach"
+  },
+  {
+   "title": "AI Mastering",
+   "url": "https://aimastering.com",
+   "description": "Automated online audio mastering service with an API and an open-source mastering algorithm.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "ai-mastering"
+  },
+  {
+   "title": "aimatchpro",
+   "url": "https://aimatch.pro",
+   "description": "Directory website for searching and discovering AI tools.",
+   "category": "Directories, Communities & Resources",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aimatch.pro",
+    "label": "Visit official site"
+   },
+   "slug": "aimatchpro"
+  },
+  {
+   "title": "AI or Not",
+   "url": "https://www.aiornot.com",
+   "description": "Detects whether images, audio, video or text were likely generated by AI.",
+   "category": "Security, Safety & Detection",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.aiornot.com",
+    "label": "Visit official site"
+   },
+   "slug": "ai-or-not"
+  },
+  {
+   "title": "AirBrush",
+   "url": "https://airbrush.com",
+   "description": "Portrait retouching app for mobile and desktop with skin smoothing, reshaping and background tools.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://airbrush.com",
+    "label": "Visit official site"
+   },
+   "slug": "airbrush"
+  },
+  {
+   "title": "AI Student Pack",
+   "url": "https://aistudentpack.com/waitlist",
+   "description": "ElevenLabs-organized bundle of discounted or complimentary AI tool subscriptions for verified students.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aistudentpack.com/waitlist",
+    "label": "Visit official site"
+   },
+   "slug": "ai-student-pack"
+  },
+  {
+   "title": "Google AI Studio",
+   "url": "https://aistudio.google.com",
+   "description": "Browser-based workspace and API key console for prototyping with Gemini and other Google models.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aistudio.google.com",
+    "label": "Visit official site"
+   },
+   "slug": "google-ai-studio"
+  },
+  {
+   "title": "Gemini model family",
+   "url": "https://aistudio.google.com/docs/models",
+   "description": "Google's multimodal foundation models for text, code, images, audio and video, available through Google's apps and APIs.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aistudio.google.com/docs/models",
+    "label": "Visit official site"
+   },
+   "slug": "gemini-model-family"
+  },
+  {
+   "title": "AIVA",
+   "url": "https://www.aiva.ai",
+   "description": "Composes instrumental music in many styles for soundtracks, games and videos, with editable output.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "aiva"
+  },
+  {
+   "title": "Amadeus Code",
+   "url": "https://www.amadeuscode.com",
+   "description": "Songwriting assistant app that generates melody and chord ideas for composers.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "amadeus-code"
+  },
+  {
+   "title": "Amazon Echo (Alexa+)",
+   "url": "https://www.amazon.com/Meet-the-new-Alexa/dp/B0DCCNHWV5",
+   "description": "Amazon's smart speakers and displays running its Alexa+ assistant.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.amazon.com/Meet-the-new-Alexa/dp/B0DCCNHWV5",
+    "label": "Visit official site"
+   },
+   "slug": "amazon-echo-alexa"
+  },
+  {
+   "title": "Amp",
+   "url": "https://ampcode.com",
+   "description": "Coding agent for the terminal and editors, originally built at Sourcegraph and now developed by an independent company.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ampcode.com",
+    "label": "Visit official site"
+   },
+   "slug": "amp"
+  },
+  {
+   "title": "Analytics Vidhya",
+   "url": "https://www.analyticsvidhya.com",
+   "description": "Community site with tutorials, articles, courses and hackathons on data science and machine learning.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.analyticsvidhya.com",
+    "label": "Visit official site"
+   },
+   "slug": "analytics-vidhya"
+  },
+  {
+   "title": "Animaker",
+   "url": "https://www.animaker.com/ai-video-maker",
+   "description": "Browser-based animation and video maker with AI generation of scripts, voiceovers and animated scenes.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "animaker"
+  },
+  {
+   "title": "Ano.chat",
+   "url": "https://ano.chat",
+   "description": "Team chat app that runs Claude Code sessions inside channels and threads with shared context.",
+   "category": "Productivity & Collaboration",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ano.chat",
+    "label": "Visit official site"
+   },
+   "slug": "ano-chat"
+  },
+  {
+   "title": "Anthropic",
+   "url": "https://www.anthropic.com",
+   "description": "AI safety company that develops the Claude family of models and the Claude apps and developer platform.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.anthropic.com",
+    "label": "Visit official site"
+   },
+   "slug": "anthropic"
+  },
+  {
+   "title": "Google Antigravity",
+   "url": "https://antigravity.google",
+   "description": "Google's agentic development platform, with a desktop app, CLI and SDK for running and supervising multiple coding agents.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://antigravity.google",
+    "label": "Visit official site"
+   },
+   "slug": "google-antigravity"
+  },
+  {
+   "title": "AnveVoice",
+   "url": "https://anvevoice.app",
+   "description": "Embeddable voice assistant for websites that can navigate pages, fill forms and click elements for visitors.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "anvevoice"
+  },
+  {
+   "title": "ANYbotics ANYmal",
+   "url": "https://www.anybotics.com",
+   "description": "Autonomous quadruped robot for routine inspection of industrial sites such as energy, chemical and mining plants.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.anybotics.com",
+    "label": "Visit official site"
+   },
+   "slug": "anybotics-anymal"
+  },
+  {
+   "title": "AnySlide",
+   "url": "https://anyslide.app",
+   "description": "Generates slide decks as editable HTML slides or fully rendered images, with support for Chinese, Japanese and Korean text.",
+   "category": "Productivity & Collaboration",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://anyslide.app",
+    "label": "Visit official site"
+   },
+   "slug": "anyslide"
+  },
+  {
+   "title": "AnythingLLM",
+   "url": "https://anythingllm.com",
+   "description": "Open-source desktop and server app for chatting with documents using local or hosted models, with agents and workspaces. `open source` `self-hosted`",
+   "category": "Open-Source & Local AI",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://anythingllm.com",
+    "label": "Visit official site"
+   },
+   "slug": "anythingllm"
+  },
+  {
+   "title": "API.market MCP Gateway",
+   "url": "https://api.market/mcp",
+   "description": "Hosted MCP gateway that lets AI agents discover, subscribe to and call APIs from the API.market catalog.",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://api.market/mcp",
+    "label": "Visit official site"
+   },
+   "slug": "api-market-mcp-gateway"
+  },
+  {
+   "title": "Noonshot for Midjourney",
+   "url": "https://app.noonshot.com/midjourney",
+   "description": "Form-based builder for assembling Midjourney prompts from styles, lighting and parameters.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://app.noonshot.com/midjourney",
+    "label": "Visit official site"
+   },
+   "slug": "noonshot-for-midjourney"
+  },
+  {
+   "title": "AppDeploy",
+   "url": "https://appdeploy.ai",
+   "description": "Deploys apps described to an MCP-capable assistant, hosting frontend and backend and returning a live URL.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://appdeploy.ai",
+    "label": "Visit official site"
+   },
+   "slug": "appdeploy"
+  },
+  {
+   "title": "Apple Intelligence",
+   "url": "https://www.apple.com/apple-intelligence/",
+   "description": "Apple's built-in AI features and Siri assistant across iPhone, iPad, Mac, Apple Watch and Vision Pro.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.apple.com/apple-intelligence/",
+    "label": "Visit official site"
+   },
+   "slug": "apple-intelligence"
+  },
+  {
+   "title": "Applied Predictive Modeling",
+   "url": "https://www.appliedpredictivemodeling.com",
+   "description": "Max Kuhn, Kjell Johnson \u2014 Practical guide to the predictive modeling process, with examples in R.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.appliedpredictivemodeling.com",
+    "label": "Visit official site"
+   },
+   "slug": "applied-predictive-modeling"
+  },
+  {
+   "title": "Apptronik Apollo",
+   "url": "https://apptronik.com",
+   "description": "Humanoid robot for warehouse, manufacturing and retail work such as picking, packing and moving materials.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://apptronik.com",
+    "label": "Visit official site"
+   },
+   "slug": "apptronik-apollo"
+  },
+  {
+   "title": "ARC Prize Leaderboard",
+   "url": "https://arcprize.org/leaderboard",
+   "description": "Leaderboard for the ARC-AGI benchmarks, which test how well AI systems solve novel reasoning puzzles, shown with cost per task.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://arcprize.org/leaderboard",
+    "label": "Visit official site"
+   },
+   "slug": "arc-prize-leaderboard"
+  },
+  {
+   "title": "Arena (formerly LMArena)",
+   "url": "https://arena.ai",
+   "description": "Public platform that ranks AI models through anonymous side-by-side comparisons voted on by users.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://arena.ai",
+    "label": "Visit official site"
+   },
+   "slug": "arena-formerly-lmarena"
+  },
+  {
+   "title": "Artbreeder",
+   "url": "https://artbreeder.com",
+   "description": "Creates and remixes portraits, characters and landscapes by blending images and adjusting visual traits collaboratively.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://artbreeder.com",
+    "label": "Visit official site"
+   },
+   "slug": "artbreeder"
+  },
+  {
+   "title": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai",
+   "description": "Independent benchmarking site comparing AI models and API providers on quality, speed and price.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://artificialanalysis.ai",
+    "label": "Visit official site"
+   },
+   "slug": "artificial-analysis"
+  },
+  {
+   "title": "Artlist AI",
+   "url": "https://artlist.io/ai",
+   "description": "Generates images, video, music and voiceovers in one workspace, with a studio for keeping characters and scenes consistent across shots.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "artlist-ai"
+  },
+  {
+   "title": "arXiv",
+   "url": "https://arxiv.org",
+   "description": "Open-access preprint server where most machine learning and AI research papers first appear.",
+   "category": "AI Search & Research",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://arxiv.org",
+    "label": "Visit official site"
+   },
+   "slug": "arxiv"
+  },
+  {
+   "title": "AssemblyAI",
+   "url": "https://www.assemblyai.com",
+   "description": "Speech AI API for transcription, speaker labeling and audio understanding, aimed at developers building voice products.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "assemblyai"
+  },
+  {
+   "title": "AssistantHunt",
+   "url": "https://assistanthunt.com",
+   "description": "Directory for discovering custom GPTs and AI assistants.",
+   "category": "Directories, Communities & Resources",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://assistanthunt.com",
+    "label": "Visit official site"
+   },
+   "slug": "assistanthunt"
+  },
+  {
+   "title": "AuditZap",
+   "url": "https://auditzap.io",
+   "description": "Audits a website for SEO, performance and site-health issues and generates code-level fix instructions.",
+   "category": "Writing & Content",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://auditzap.io",
+    "label": "Visit official site"
+   },
+   "slug": "auditzap"
+  },
+  {
+   "title": "Aurcue",
+   "url": "https://www.aurcue.com",
+   "description": "Style assistant that suggests colors, outfits, hairstyles and glasses from a single photo.",
+   "category": "Specialized & Industry Tools",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.aurcue.com",
+    "label": "Visit official site"
+   },
+   "slug": "aurcue"
+  },
+  {
+   "title": "Autotouch AI",
+   "url": "https://www.autotouch.ai",
+   "description": "Sales engagement platform for B2B teams with account research agents, contact enrichment and multichannel outreach sequences.",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.autotouch.ai",
+    "label": "Visit official site"
+   },
+   "slug": "autotouch-ai"
+  },
+  {
+   "title": "AVCLabs Video Enhancer AI",
+   "url": "https://www.avclabs.com/video-enhancer-ai",
+   "description": "Desktop software that upscales, denoises and restores low-resolution video footage.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.avclabs.com/video-enhancer-ai",
+    "label": "Visit official site"
+   },
+   "slug": "avclabs-video-enhancer-ai"
+  },
+  {
+   "title": "Amazon Bedrock",
+   "url": "https://aws.amazon.com/bedrock/",
+   "description": "AWS managed service for running inference and building agents on foundation models from many providers.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aws.amazon.com/bedrock/",
+    "label": "Visit official site"
+   },
+   "slug": "amazon-bedrock"
+  },
+  {
+   "title": "Amazon EC2",
+   "url": "https://aws.amazon.com/ec2/",
+   "description": "Amazon's cloud compute service, including GPU instance families for model training and inference.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aws.amazon.com/ec2/",
+    "label": "Visit official site"
+   },
+   "slug": "amazon-ec2"
+  },
+  {
+   "title": "AWS Educate",
+   "url": "https://aws.amazon.com/education/awseducate/",
+   "description": "Amazon's learning program with self-paced cloud and AI courses, hands-on labs and digital badges for new learners.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aws.amazon.com/education/awseducate/",
+    "label": "Visit official site"
+   },
+   "slug": "aws-educate"
+  },
+  {
+   "title": "AWS AI Services",
+   "url": "https://aws.amazon.com/machine-learning/ai-services/",
+   "description": "Amazon's managed APIs for speech, text, vision, translation and document analysis, alongside Bedrock and SageMaker.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aws.amazon.com/machine-learning/ai-services/",
+    "label": "Visit official site"
+   },
+   "slug": "aws-ai-services"
+  },
+  {
+   "title": "Amazon Nova",
+   "url": "https://aws.amazon.com/nova/",
+   "description": "Amazon's own foundation models for reasoning, speech and multimodal embeddings, available through Amazon Bedrock.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://aws.amazon.com/nova/",
+    "label": "Visit official site"
+   },
+   "slug": "amazon-nova"
+  },
+  {
+   "title": "Azure for Students",
+   "url": "https://azure.microsoft.com/en-us/free/students",
+   "description": "Microsoft program that gives verified students Azure credit and access to selected cloud and AI services.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://azure.microsoft.com/en-us/free/students",
+    "label": "Visit official site"
+   },
+   "slug": "azure-for-students"
+  },
+  {
+   "title": "Foundry Tools (formerly Azure AI services)",
+   "url": "https://azure.microsoft.com/en-us/products/ai-foundry/tools",
+   "description": "Microsoft's prebuilt APIs for vision, speech, language, translation and document processing.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://azure.microsoft.com/en-us/products/ai-foundry/tools",
+    "label": "Visit official site"
+   },
+   "slug": "foundry-tools-formerly-azure-ai-services"
+  },
+  {
+   "title": "Phi",
+   "url": "https://azure.microsoft.com/en-us/products/phi",
+   "description": "Microsoft's family of small open-weight language models for on-device and low-cost inference. `open source` `self-hosted`",
+   "category": "Open-Source & Local AI",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://azure.microsoft.com/en-us/products/phi",
+    "label": "Visit official site"
+   },
+   "slug": "phi"
+  },
+  {
+   "title": "Azure GPU Virtual Machines",
+   "url": "https://azure.microsoft.com/en-us/services/virtual-machines/gpu/",
+   "description": "GPU-accelerated virtual machines on Microsoft Azure for AI training, inference and visualization.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://azure.microsoft.com/en-us/services/virtual-machines/gpu/",
+    "label": "Visit official site"
+   },
+   "slug": "azure-gpu-virtual-machines"
+  },
+  {
+   "title": "Baseten",
+   "url": "https://www.baseten.co",
+   "description": "Platform for deploying and scaling custom and open-weight models in production with dedicated inference infrastructure.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.baseten.co",
+    "label": "Visit official site"
+   },
+   "slug": "baseten"
+  },
+  {
+   "title": "Beautiful.ai",
+   "url": "https://www.beautiful.ai",
+   "description": "Presentation software that applies design rules automatically and generates slide drafts from prompts.",
+   "category": "Productivity & Collaboration",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.beautiful.ai",
+    "label": "Visit official site"
+   },
+   "slug": "beautiful-ai"
+  },
+  {
+   "title": "Bee",
+   "url": "https://bee.computer",
+   "description": "Amazon's wearable and phone-attached recorders that turn conversations and calls into summaries, reminders and to-dos.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://bee.computer",
+    "label": "Visit official site"
+   },
+   "slug": "bee"
+  },
+  {
+   "title": "BeFunky",
+   "url": "https://www.befunky.com",
+   "description": "Online photo editor, collage maker and graphic design tool with automatic enhancement and background removal.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.befunky.com",
+    "label": "Visit official site"
+   },
+   "slug": "befunky"
+  },
+  {
+   "title": "Berrry",
+   "url": "https://berrry.app",
+   "description": "Turns Twitter posts and Reddit content into small generated web apps.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://berrry.app",
+    "label": "Visit official site"
+   },
+   "slug": "berrry"
+  },
+  {
+   "title": "BestAIFor.com",
+   "url": "https://bestaifor.com",
+   "description": "Directory of AI tools and apps organized by use case.",
+   "category": "Directories, Communities & Resources",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://bestaifor.com",
+    "label": "Visit official site"
+   },
+   "slug": "bestaifor-com"
+  },
+  {
+   "title": "bestAIpacks",
+   "url": "https://bestaipacks.com",
+   "description": "Directory of AI tools organized by category with reviewed picks.",
+   "category": "Directories, Communities & Resources",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://bestaipacks.com",
+    "label": "Visit official site"
+   },
+   "slug": "bestaipacks"
+  },
+  {
+   "title": "Better Analyst",
+   "url": "https://betteranalyst.com",
+   "description": "AI data analyst that connects spreadsheets, databases and analytics sources, answers questions in plain English and builds dashboards and reports.",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://betteranalyst.com",
+    "label": "Visit official site"
+   },
+   "slug": "better-analyst"
+  },
+  {
+   "title": "FLUX",
+   "url": "https://bfl.ai",
+   "description": "Image generation and editing model family from Black Forest Labs, with hosted API models and open-weight variants.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://bfl.ai",
+    "label": "Visit official site"
+   },
+   "slug": "flux"
+  },
+  {
+   "title": "Bigjpg",
+   "url": "https://bigjpg.com",
+   "description": "Online upscaler that enlarges images, particularly anime-style artwork and illustrations, using neural networks.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://bigjpg.com",
+    "label": "Visit official site"
+   },
+   "slug": "bigjpg"
+  },
+  {
+   "title": "Bing Image Creator",
+   "url": "https://www.bing.com/images/create",
+   "description": "Microsoft's image generator in Bing and Copilot, offering a choice of Microsoft and OpenAI image models.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.bing.com/images/create",
+    "label": "Visit official site"
+   },
+   "slug": "bing-image-creator"
+  },
+  {
+   "title": "DaVinci Resolve",
+   "url": "https://www.blackmagicdesign.com/products/davinciresolve/",
+   "description": "Professional video editing, color grading and audio suite with machine-learning masking, transcription and upscaling.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.blackmagicdesign.com/products/davinciresolve/",
+    "label": "Visit official site"
+   },
+   "slug": "davinci-resolve"
+  },
+  {
+   "title": "Microsoft AI Blog",
+   "url": "https://blogs.microsoft.com/ai/",
+   "description": "Microsoft's official stories and announcements about its AI research and products.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://blogs.microsoft.com/ai/",
+    "label": "Visit official site"
+   },
+   "slug": "microsoft-ai-blog"
+  },
+  {
+   "title": "Bolt.new",
+   "url": "https://bolt.new",
+   "description": "In-browser builder from StackBlitz that generates, runs and deploys web applications from prompts using WebContainers.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://bolt.new",
+    "label": "Visit official site"
+   },
+   "slug": "bolt-new"
+  },
+  {
+   "title": "Boomy",
+   "url": "https://boomy.com",
+   "description": "Lets users create songs with generative models and release them to streaming platforms.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "boomy"
+  },
+  {
+   "title": "Boppy",
+   "url": "https://boppy.me",
+   "description": "Generates full songs with lyrics from a text description in any genre.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "boppy"
+  },
+  {
+   "title": "Boston Dynamics Atlas",
+   "url": "https://bostondynamics.com/atlas/",
+   "description": "Electric humanoid robot for industrial tasks, now built as a product for early customers.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://bostondynamics.com/atlas/",
+    "label": "Visit official site"
+   },
+   "slug": "boston-dynamics-atlas"
+  },
+  {
+   "title": "Boston Dynamics Spot",
+   "url": "https://bostondynamics.com/products/spot/",
+   "description": "Quadruped robot for industrial inspection, site monitoring and research, with a programmable API and payload mounts.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://bostondynamics.com/products/spot/",
+    "label": "Visit official site"
+   },
+   "slug": "boston-dynamics-spot"
+  },
+  {
+   "title": "BotDirectory",
+   "url": "https://botdirectory.ai",
+   "description": "Directory of ready-to-use prompts for scheduled AI-agent workflows, organized by use case and required integrations. `open source`",
+   "category": "Directories, Communities & Resources",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://botdirectory.ai",
+    "label": "Visit official site"
+   },
+   "slug": "botdirectory"
+  },
+  {
+   "title": "Braintrust",
+   "url": "https://www.braintrust.dev",
+   "description": "Evaluation and observability platform for scoring, comparing and monitoring LLM applications and agents.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.braintrust.dev",
+    "label": "Visit official site"
+   },
+   "slug": "braintrust"
+  },
+  {
+   "title": "Brave Leo",
+   "url": "https://brave.com/leo/",
+   "description": "Assistant built into the Brave browser for summarizing pages and answering questions with a privacy focus.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://brave.com/leo/",
+    "label": "Visit official site"
+   },
+   "slug": "brave-leo"
+  },
+  {
+   "title": "Breeze.ai",
+   "url": "https://breeze.ai",
+   "description": "Generates product photos and ad creatives for e-commerce brands and marketers.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://breeze.ai",
+    "label": "Visit official site"
+   },
+   "slug": "breeze-ai"
+  },
+  {
+   "title": "Brilliant Labs Halo",
+   "url": "https://www.brilliant.xyz/products/halo",
+   "description": "Lightweight AI glasses with a small color display, built on open-source software.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.brilliant.xyz/products/halo",
+    "label": "Visit official site"
+   },
+   "slug": "brilliant-labs-halo"
+  },
+  {
+   "title": "Bronze",
+   "url": "https://bronze.ai",
+   "description": "Audio format and toolset that lets artists release music as generative models that play differently on each listen.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "bronze"
+  },
+  {
+   "title": "Browserbase (Stagehand)",
+   "url": "https://www.browserbase.com",
+   "description": "Hosted headless-browser infrastructure for agents, plus Stagehand, an open-source framework for scripted and agentic browser automation.",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.browserbase.com",
+    "label": "Visit official site"
+   },
+   "slug": "browserbase-stagehand"
+  },
+  {
+   "title": "Buddy",
+   "url": "https://buddy.works",
+   "description": "CI/CD platform with cloud sandboxes for coding agents and an MCP server for running pipelines, deployments and reading build logs.",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://buddy.works",
+    "label": "Visit official site"
+   },
+   "slug": "buddy"
+  },
+  {
+   "title": "bugfree.ai",
+   "url": "https://bugfree.ai",
+   "description": "Practice platform for system design and behavioral interviews with AI-generated feedback.",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://bugfree.ai",
+    "label": "Visit official site"
+   },
+   "slug": "bugfree-ai"
+  },
+  {
+   "title": "NVIDIA NIM (build.nvidia.com)",
+   "url": "https://build.nvidia.com",
+   "description": "NVIDIA's catalog of hosted model APIs and downloadable inference microservices for language, vision, speech and science models. `self-hosted`",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://build.nvidia.com",
+    "label": "Visit official site"
+   },
+   "slug": "nvidia-nim-build-nvidia-com"
+  },
+  {
+   "title": "Build Club",
+   "url": "https://www.buildclub.ai",
+   "description": "Community and learning platform for people building AI products, with courses, events and project showcases.",
+   "category": "Directories, Communities & Resources",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.buildclub.ai",
+    "label": "Visit official site"
+   },
+   "slug": "build-club"
+  },
+  {
+   "title": "Understanding Machine Learning: From Theory to Algorithms",
+   "url": "https://www.cambridge.org/core/books/understanding-machine-learning/7D30FE3BDF3FCFC6C3C9C6A9AFD67F43",
+   "description": "Shai Shalev-Shwartz, Shai Ben-David \u2014 Rigorous introduction to the theory behind machine learning algorithms.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.cambridge.org/core/books/understanding-machine-learning/7D30FE3BDF3FCFC6C3C9C6A9AFD67F43",
+    "label": "Visit official site"
+   },
+   "slug": "understanding-machine-learning-from-theory-to-algorithms"
+  },
+  {
+   "title": "Canva",
+   "url": "https://www.canva.com",
+   "description": "Online design platform for graphics, presentations and video, with built-in image generation, photo editing and writing tools.",
+   "category": "Design & Creative Tools",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.canva.com",
+    "label": "Visit official site"
+   },
+   "slug": "canva"
+  },
+  {
+   "title": "CapCut",
+   "url": "https://www.capcut.com",
+   "description": "Video editor for mobile, desktop and web with auto-captions, templates and built-in generative tools.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.capcut.com",
+    "label": "Visit official site"
+   },
+   "slug": "capcut"
+  },
+  {
+   "title": "Captions",
+   "url": "https://www.captions.ai",
+   "description": "Mobile and web video app for talking-head content with auto-captions, editing and generated presenters.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.captions.ai",
+    "label": "Visit official site"
+   },
+   "slug": "captions"
+  },
+  {
+   "title": "Cartesia",
+   "url": "https://cartesia.ai",
+   "description": "Low-latency text-to-speech and voice API for building real-time voice agents.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "cartesia"
+  },
+  {
+   "title": "Cerebras",
+   "url": "https://www.cerebras.ai",
+   "description": "Maker of wafer-scale AI chips that also runs a cloud API for high-speed inference on open and partner models.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.cerebras.ai",
+    "label": "Visit official site"
+   },
+   "slug": "cerebras"
+  },
+  {
+   "title": "CereProc",
+   "url": "https://www.cereproc.com",
+   "description": "Develops text-to-speech voices with regional accents and custom voice creation for products and accessibility.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "cereproc"
+  },
+  {
+   "title": "Character.AI",
+   "url": "https://character.ai",
+   "description": "Platform for chatting with user-created AI characters and role-play personas.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://character.ai",
+    "label": "Visit official site"
+   },
+   "slug": "character-ai"
+  },
+  {
+   "title": "DeepSeek",
+   "url": "https://chat.deepseek.com",
+   "description": "Chat assistant from Chinese lab DeepSeek, built on its reasoning-capable language models.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://chat.deepseek.com",
+    "label": "Visit official site"
+   },
+   "slug": "deepseek"
+  },
+  {
+   "title": "Vibe (formerly Le Chat)",
+   "url": "https://chat.mistral.ai",
+   "description": "Mistral AI's assistant and agent for chat, work automation and coding, on the web and as a CLI and editor extension; previously called Le Chat.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://chat.mistral.ai",
+    "label": "Visit official site"
+   },
+   "slug": "vibe-formerly-le-chat"
+  },
+  {
+   "title": "Qwen Chat",
+   "url": "https://chat.qwen.ai",
+   "description": "Alibaba's chat assistant for the Qwen model family, with coding, search and multimodal features.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://chat.qwen.ai",
+    "label": "Visit official site"
+   },
+   "slug": "qwen-chat"
+  },
+  {
+   "title": "ChatGPT",
+   "url": "https://chatgpt.com",
+   "description": "General-purpose AI assistant from OpenAI for chat, writing, coding, research, image creation and agentic tasks.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://chatgpt.com",
+    "label": "Visit official site"
+   },
+   "slug": "chatgpt"
+  },
+  {
+   "title": "ChatPDF",
+   "url": "https://www.chatpdf.com",
+   "description": "Lets you ask questions about an uploaded PDF and get answers with page references.",
+   "category": "AI Search & Research",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.chatpdf.com",
+    "label": "Visit official site"
+   },
+   "slug": "chatpdf"
+  },
+  {
+   "title": "Keyword Surfer",
+   "url": "https://chromewebstore.google.com/detail/keyword-surfer/bafijghppfhdpldihckdcadbcobikaca",
+   "description": "Chrome extension from Surfer that shows search volume, related keywords and on-page data in Google results.",
+   "category": "Writing & Content",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://chromewebstore.google.com/detail/keyword-surfer/bafijghppfhdpldihckdcadbcobikaca",
+    "label": "Visit official site"
+   },
+   "slug": "keyword-surfer"
+  },
+  {
+   "title": "CiteMe",
+   "url": "https://citeme.app",
+   "description": "Citation generator that searches scholarly databases and formats references in many styles, with browser and word-processor add-ons.",
+   "category": "AI Search & Research",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://citeme.app",
+    "label": "Visit official site"
+   },
+   "slug": "citeme"
+  },
+  {
+   "title": "Civitai",
+   "url": "https://civitai.com",
+   "description": "Community hub for sharing and downloading open image and video model checkpoints, LoRAs and example prompts, with on-site generation.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://civitai.com",
+    "label": "Visit official site"
+   },
+   "slug": "civitai"
+  },
+  {
+   "title": "Claid.ai",
+   "url": "https://claid.ai",
+   "description": "Product-photo enhancement, background generation and upscaling for e-commerce, available as an app and an API.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://claid.ai",
+    "label": "Visit official site"
+   },
+   "slug": "claid-ai"
+  },
+  {
+   "title": "Clarifai",
+   "url": "https://www.clarifai.com",
+   "description": "Platform for building, deploying and running vision, language and audio models through one API.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.clarifai.com",
+    "label": "Visit official site"
+   },
+   "slug": "clarifai"
+  },
+  {
+   "title": "Claude",
+   "url": "https://claude.ai",
+   "description": "AI assistant from Anthropic for writing, analysis, coding and working with documents, on web, desktop and mobile.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://claude.ai",
+    "label": "Visit official site"
+   },
+   "slug": "claude"
+  },
+  {
+   "title": "Claude Code",
+   "url": "https://claude.com/product/claude-code",
+   "description": "Agentic coding tool from Anthropic that reads a codebase, edits files and runs commands from the terminal, IDE, desktop app or web.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://claude.com/product/claude-code",
+    "label": "Visit official site"
+   },
+   "slug": "claude-code"
+  },
+  {
+   "title": "Claude Cowork",
+   "url": "https://claude.com/product/cowork",
+   "description": "Anthropic's desktop agent that works across local files, connected apps and the browser to complete multi-step tasks.",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://claude.com/product/cowork",
+    "label": "Visit official site"
+   },
+   "slug": "claude-cowork"
+  },
+  {
+   "title": "Cline",
+   "url": "https://cline.bot",
+   "description": "Open-source coding agent for VS Code, JetBrains, the terminal and desktop that plans and applies changes with user approval. `open source`",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://cline.bot",
+    "label": "Visit official site"
+   },
+   "slug": "cline"
+  },
+  {
+   "title": "Clipdrop",
+   "url": "https://clipdrop.co",
+   "description": "Set of image tools for background removal, relighting, upscaling, cleanup and generation, owned by Jasper.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://clipdrop.co",
+    "label": "Visit official site"
+   },
+   "slug": "clipdrop"
+  },
+  {
+   "title": "ClipSpeedAI",
+   "url": "https://clipspeed.ai",
+   "description": "Finds highlight moments in long videos and exports them as short clips for streamers and creators.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://clipspeed.ai",
+    "label": "Visit official site"
+   },
+   "slug": "clipspeedai"
+  },
+  {
+   "title": "Google Compute Engine",
+   "url": "https://cloud.google.com/compute",
+   "description": "Google Cloud virtual machines with attachable GPUs for machine learning workloads.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://cloud.google.com/compute",
+    "label": "Visit official site"
+   },
+   "slug": "google-compute-engine"
+  },
+  {
+   "title": "Dialogflow (Conversational Agents)",
+   "url": "https://cloud.google.com/dialogflow",
+   "description": "Google Cloud service for building text and voice conversational agents with flows, intents and generative models.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "dialogflow-conversational-agents"
+  },
+  {
+   "title": "Google Cloud AI",
+   "url": "https://cloud.google.com/products/ai",
+   "description": "Google Cloud's AI portfolio, including Vertex AI and APIs for vision, speech, language and translation.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://cloud.google.com/products/ai",
+    "label": "Visit official site"
+   },
+   "slug": "google-cloud-ai"
+  },
+  {
+   "title": "Gemini Enterprise Agent Platform (formerly Vertex AI)",
+   "url": "https://cloud.google.com/vertex-ai",
+   "description": "Google Cloud platform for building, deploying and governing AI agents and applications on Gemini and partner models.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://cloud.google.com/vertex-ai",
+    "label": "Visit official site"
+   },
+   "slug": "gemini-enterprise-agent-platform-formerly-vertex-ai"
+  },
+  {
+   "title": "Claude Agent SDK",
+   "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+   "description": "Python and TypeScript SDK exposing the agent loop, tools and context management that power Claude Code.",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://code.claude.com/docs/en/agent-sdk/overview",
+    "label": "Visit official site"
+   },
+   "slug": "claude-agent-sdk"
+  },
+  {
+   "title": "Codeflash",
+   "url": "https://www.codeflash.ai",
+   "description": "Finds faster versions of Python code and verifies them with tests and benchmarks before proposing changes.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.codeflash.ai",
+    "label": "Visit official site"
+   },
+   "slug": "codeflash"
+  },
+  {
+   "title": "CodeRabbit",
+   "url": "https://www.coderabbit.ai",
+   "description": "Automated reviewer that comments on pull requests with line-level findings and suggested fixes.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.coderabbit.ai",
+    "label": "Visit official site"
+   },
+   "slug": "coderabbit"
+  },
+  {
+   "title": "Cohere",
+   "url": "https://cohere.com",
+   "description": "Enterprise AI company offering generation, embedding, reranking, document parsing and transcription models via API and private deployment.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://cohere.com",
+    "label": "Visit official site"
+   },
+   "slug": "cohere"
+  },
+  {
+   "title": "Google Colab",
+   "url": "https://colab.research.google.com",
+   "description": "Hosted Jupyter notebook service from Google with access to GPUs for learning and prototyping.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://colab.research.google.com",
+    "label": "Visit official site"
+   },
+   "slug": "google-colab"
+  },
+  {
+   "title": "ComfyUI",
+   "url": "https://www.comfy.org",
+   "description": "Open-source node-based interface for building image, video and audio generation workflows with diffusion models. `open source` `self-hosted`",
+   "category": "Open-Source & Local AI",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.comfy.org",
+    "label": "Visit official site"
+   },
+   "slug": "comfyui"
+  },
+  {
+   "title": "Comicory",
+   "url": "https://www.comicory.com",
+   "description": "Generates multi-panel comics from a story prompt while keeping characters consistent across panels.",
+   "category": "Design & Creative Tools",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.comicory.com",
+    "label": "Visit official site"
+   },
+   "slug": "comicory"
+  },
+  {
+   "title": "Composio",
+   "url": "https://composio.dev",
+   "description": "Integration layer that gives agents authenticated access to hundreds of third-party apps through managed tools and MCP.",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://composio.dev",
+    "label": "Visit official site"
+   },
+   "slug": "composio"
+  },
+  {
+   "title": "Connected Papers",
+   "url": "https://www.connectedpapers.com",
+   "description": "Builds a visual graph of papers related to a starting paper.",
+   "category": "AI Search & Research",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.connectedpapers.com",
+    "label": "Visit official site"
+   },
+   "slug": "connected-papers"
+  },
+  {
+   "title": "Consensus",
+   "url": "https://consensus.app",
+   "description": "Search engine that answers research questions with summaries drawn from peer-reviewed papers.",
+   "category": "AI Search & Research",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://consensus.app",
+    "label": "Visit official site"
+   },
+   "slug": "consensus"
+  },
+  {
+   "title": "Content Credentials (C2PA)",
+   "url": "https://contentcredentials.org",
+   "description": "Open standard and verification tools for attaching tamper-evident provenance metadata to images, video and audio.",
+   "category": "Security, Safety & Detection",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://contentcredentials.org",
+    "label": "Visit official site"
+   },
+   "slug": "content-credentials-c2pa"
+  },
+  {
+   "title": "![Contributors to awesome-ai-tools",
+   "url": "https://contrib.rocks/image?repo=eudk/awesome-ai-tools",
+   "description": "](https://github.com/eudk/awesome-ai-tools/graphs/contributors)",
+   "category": "Acknowledgments",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://contrib.rocks/image?repo=eudk/awesome-ai-tools",
+    "label": "Visit official site"
+   },
+   "slug": "contributors-to-awesome-ai-tools"
+  },
+  {
+   "title": "Microsoft Copilot",
+   "url": "https://copilot.com",
+   "description": "Microsoft's assistant for chat, search and image creation, with a version integrated into Microsoft 365 apps.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://copilot.com",
+    "label": "Visit official site"
+   },
+   "slug": "microsoft-copilot"
+  },
+  {
+   "title": "Copy.ai",
+   "url": "https://www.copy.ai",
+   "description": "Go-to-market workflow platform for sales and marketing content, now part of Fullcast.",
+   "category": "Writing & Content",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.copy.ai",
+    "label": "Visit official site"
+   },
+   "slug": "copy-ai"
+  },
+  {
+   "title": "Copyleaks",
+   "url": "https://copyleaks.com",
+   "description": "Plagiarism and AI-content detection for text and code across many languages, with an API.",
+   "category": "Security, Safety & Detection",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://copyleaks.com",
+    "label": "Visit official site"
+   },
+   "slug": "copyleaks"
+  },
+  {
+   "title": "Google Coral",
+   "url": "https://coral.ai",
+   "description": "Google's edge AI platform: Edge TPU boards and accelerators plus the newer Coral NPU design.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://coral.ai",
+    "label": "Visit official site"
+   },
+   "slug": "google-coral"
+  },
+  {
+   "title": "CoreWeave",
+   "url": "https://www.coreweave.com",
+   "description": "Cloud provider specializing in large-scale GPU infrastructure for AI training and inference.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.coreweave.com",
+    "label": "Visit official site"
+   },
+   "slug": "coreweave"
+  },
+  {
+   "title": "fast.ai",
+   "url": "https://course.fast.ai",
+   "description": "Practical deep learning courses and the fastai library, taught code-first for programmers.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://course.fast.ai",
+    "label": "Visit official site"
+   },
+   "slug": "fast-ai"
+  },
+  {
+   "title": "Coursera",
+   "url": "https://www.coursera.org",
+   "description": "Online course platform hosting university and industry programs, including widely used machine learning courses.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.coursera.org",
+    "label": "Visit official site"
+   },
+   "slug": "coursera"
+  },
+  {
+   "title": "Machine Learning Specialization (Andrew Ng, Coursera)",
+   "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+   "description": "Andrew Ng's introductory course series on supervised learning, neural networks and recommender systems, taught in Python.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.coursera.org/specializations/machine-learning-introduction",
+    "label": "Visit official site"
+   },
+   "slug": "machine-learning-specialization-andrew-ng-coursera"
+  },
+  {
+   "title": "NightCafe",
+   "url": "https://creator.nightcafe.studio",
+   "description": "Generates art with a choice of image models and hosts community challenges and galleries.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://creator.nightcafe.studio",
+    "label": "Visit official site"
+   },
+   "slug": "nightcafe"
+  },
+  {
+   "title": "Credyt",
+   "url": "https://credyt.ai",
+   "description": "Usage-based billing and cost tracking infrastructure for AI products.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://credyt.ai",
+    "label": "Visit official site"
+   },
+   "slug": "credyt"
+  },
+  {
+   "title": "CrewAI",
+   "url": "https://www.crewai.com",
+   "description": "Python framework for orchestrating role-based teams of agents that collaborate on tasks. `open source`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.crewai.com",
+    "label": "Visit official site"
+   },
+   "slug": "crewai"
+  },
+  {
+   "title": "HELM",
+   "url": "https://crfm.stanford.edu/helm/",
+   "description": "Stanford's Holistic Evaluation of Language Models, a framework and set of leaderboards evaluating models across many scenarios and metrics.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://crfm.stanford.edu/helm/",
+    "label": "Visit official site"
+   },
+   "slug": "helm"
+  },
+  {
+   "title": "Balabolka",
+   "url": "https://www.cross-plus-a.com/balabolka.htm",
+   "description": "Windows text-to-speech program that reads documents aloud and saves audio files using installed system voices.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "balabolka"
+  },
+  {
+   "title": "Crusoe",
+   "url": "https://www.crusoe.ai",
+   "description": "AI infrastructure company that builds data centers and rents GPU compute through its own cloud.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.crusoe.ai",
+    "label": "Visit official site"
+   },
+   "slug": "crusoe"
+  },
+  {
+   "title": "Grok Build (formerly Cursor)",
+   "url": "https://cursor.com",
+   "description": "AI code editor based on VS Code with codebase-aware chat, autocomplete and agents that edit across files; renamed from Cursor in late 2026 after SpaceX acquired its maker.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://cursor.com",
+    "label": "Visit official site"
+   },
+   "slug": "grok-build-formerly-cursor"
+  },
+  {
+   "title": "CustomPod",
+   "url": "https://custompod.io",
+   "description": "Creates a personalized daily audio briefing from updates on a user's chosen sites and apps.",
+   "category": "Productivity & Collaboration",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://custompod.io",
+    "label": "Visit official site"
+   },
+   "slug": "custompod"
+  },
+  {
+   "title": "PhotoDirector",
+   "url": "https://www.cyberlink.com/products/photodirector-photo-editing-software-365/overview_en_US.html",
+   "description": "CyberLink photo editor with layer editing, object removal, sky replacement and generative style effects.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.cyberlink.com/products/photodirector-photo-editing-software-365/overview_en_US.html",
+    "label": "Visit official site"
+   },
+   "slug": "photodirector"
+  },
+  {
+   "title": "D-ID",
+   "url": "https://www.d-id.com",
+   "description": "Creates talking-avatar videos and interactive agents from a photo and a script or audio.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.d-id.com",
+    "label": "Visit official site"
+   },
+   "slug": "d-id"
+  },
+  {
+   "title": "Dadabots",
+   "url": "https://dadabots.com",
+   "description": "Research duo that trains neural networks on raw audio and runs nonstop generative music livestreams.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "dadabots"
+  },
+  {
+   "title": "Machine Learning Scientist with Python (DataCamp)",
+   "url": "https://www.datacamp.com/tracks/machine-learning-scientist-with-python",
+   "description": "DataCamp career track teaching supervised, unsupervised and deep learning methods in Python.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.datacamp.com/tracks/machine-learning-scientist-with-python",
+    "label": "Visit official site"
+   },
+   "slug": "machine-learning-scientist-with-python-datacamp"
+  },
+  {
+   "title": "DataRobot",
+   "url": "https://www.datarobot.com",
+   "description": "Enterprise platform for building, deploying and governing predictive and generative AI applications.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.datarobot.com",
+    "label": "Visit official site"
+   },
+   "slug": "datarobot"
+  },
+  {
+   "title": "Data Science Central",
+   "url": "https://www.datasciencecentral.com",
+   "description": "Community publication with articles and discussions on data science, analytics and AI.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.datasciencecentral.com",
+    "label": "Visit official site"
+   },
+   "slug": "data-science-central"
+  },
+  {
+   "title": "Decagon",
+   "url": "https://decagon.ai",
+   "description": "Customer support agents for enterprises across chat, email and voice.",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "decagon"
+  },
+  {
+   "title": "Deep Image",
+   "url": "https://deep-image.ai",
+   "description": "Online and API service for upscaling, denoising and enhancing photos in bulk.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deep-image.ai",
+    "label": "Visit official site"
+   },
+   "slug": "deep-image"
+  },
+  {
+   "title": "DeepAI",
+   "url": "https://deepai.org",
+   "description": "Provides browser-based image generation, editing and chat tools along with simple APIs for developers.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deepai.org",
+    "label": "Visit official site"
+   },
+   "slug": "deepai"
+  },
+  {
+   "title": "Deep Angel",
+   "url": "https://deepangel.media.mit.edu",
+   "description": "MIT Media Lab art and research project that detects and erases objects from photos to illustrate media manipulation.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deepangel.media.mit.edu",
+    "label": "Visit official site"
+   },
+   "slug": "deep-angel"
+  },
+  {
+   "title": "Deep Art Effects",
+   "url": "https://www.deeparteffects.com",
+   "description": "Applies artistic style-transfer filters to photos, available as mobile and desktop apps.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.deeparteffects.com",
+    "label": "Visit official site"
+   },
+   "slug": "deep-art-effects"
+  },
+  {
+   "title": "Deep Dream Generator",
+   "url": "https://deepdreamgenerator.com",
+   "description": "Online generator and community for creating images with text-to-image models and the original DeepDream style effects.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deepdreamgenerator.com",
+    "label": "Visit official site"
+   },
+   "slug": "deep-dream-generator"
+  },
+  {
+   "title": "Deepgram",
+   "url": "https://deepgram.com",
+   "description": "Speech-to-text, text-to-speech and voice-agent APIs for developers.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "deepgram"
+  },
+  {
+   "title": "DeepInfra",
+   "url": "https://deepinfra.com",
+   "description": "Serverless inference API for open-weight language, embedding, image and speech models.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deepinfra.com",
+    "label": "Visit official site"
+   },
+   "slug": "deepinfra"
+  },
+  {
+   "title": "DeepL",
+   "url": "https://www.deepl.com",
+   "description": "Machine translation service for text and documents, with a writing assistant and a developer API.",
+   "category": "Writing & Content",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.deepl.com",
+    "label": "Visit official site"
+   },
+   "slug": "deepl"
+  },
+  {
+   "title": "DeepLearning.AI",
+   "url": "https://www.deeplearning.ai",
+   "description": "Andrew Ng's education company offering courses and specializations on machine learning, deep learning and generative AI.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.deeplearning.ai",
+    "label": "Visit official site"
+   },
+   "slug": "deeplearning-ai"
+  },
+  {
+   "title": "Machine Learning Yearning",
+   "url": "https://www.deeplearning.ai/machine-learning-yearning/",
+   "description": "Andrew Ng \u2014 Short guide to structuring machine learning projects and diagnosing errors.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.deeplearning.ai/machine-learning-yearning/",
+    "label": "Visit official site"
+   },
+   "slug": "machine-learning-yearning"
+  },
+  {
+   "title": "Deep Learning",
+   "url": "https://www.deeplearningbook.org",
+   "description": "Ian Goodfellow, Yoshua Bengio, Aaron Courville \u2014 Comprehensive textbook on deep learning foundations and methods, readable online.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.deeplearningbook.org",
+    "label": "Visit official site"
+   },
+   "slug": "deep-learning"
+  },
+  {
+   "title": "Google DeepMind",
+   "url": "https://deepmind.google",
+   "description": "Google's AI research lab behind the Gemini models, AlphaFold and AlphaGo.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deepmind.google",
+    "label": "Visit official site"
+   },
+   "slug": "google-deepmind"
+  },
+  {
+   "title": "Google DeepMind Blog",
+   "url": "https://deepmind.google/blog/",
+   "description": "Google DeepMind's posts on research results, model releases and real-world applications.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deepmind.google/blog/",
+    "label": "Visit official site"
+   },
+   "slug": "google-deepmind-blog"
+  },
+  {
+   "title": "Gemini Robotics",
+   "url": "https://deepmind.google/models/gemini-robotics/",
+   "description": "Google DeepMind's vision-language-action and embodied-reasoning models for controlling robots.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deepmind.google/models/gemini-robotics/",
+    "label": "Visit official site"
+   },
+   "slug": "gemini-robotics"
+  },
+  {
+   "title": "Lyria",
+   "url": "https://deepmind.google/models/lyria/",
+   "description": "Google DeepMind's music generation models for creating tracks and clips from text prompts.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "lyria"
+  },
+  {
+   "title": "SynthID Detector",
+   "url": "https://deepmind.google/models/synthid/",
+   "description": "Google's watermarking system and portal for checking whether media carries a SynthID watermark.",
+   "category": "Security, Safety & Detection",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deepmind.google/models/synthid/",
+    "label": "Visit official site"
+   },
+   "slug": "synthid-detector"
+  },
+  {
+   "title": "Deepnote",
+   "url": "https://deepnote.com",
+   "description": "Collaborative data notebook with AI assistance for writing and explaining SQL and Python analyses.",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deepnote.com",
+    "label": "Visit official site"
+   },
+   "slug": "deepnote"
+  },
+  {
+   "title": "DeepTranslate",
+   "url": "https://deeptranslate.ai",
+   "description": "Browser extension for bilingual web page translation, with tools for translating documents and video subtitles.",
+   "category": "Writing & Content",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://deeptranslate.ai",
+    "label": "Visit official site"
+   },
+   "slug": "deeptranslate"
+  },
+  {
+   "title": "Describely (by Copysmith)",
+   "url": "https://describely.ai",
+   "description": "Generates and enriches e-commerce product descriptions, titles and metadata in bulk; successor to the Copysmith copywriting tool.",
+   "category": "Writing & Content",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://describely.ai",
+    "label": "Visit official site"
+   },
+   "slug": "describely-by-copysmith"
+  },
+  {
+   "title": "Descript",
+   "url": "https://www.descript.com",
+   "description": "Edits video and podcasts by editing the transcript, with transcription, filler-word removal and voice tools.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "descript"
+  },
+  {
+   "title": "Meta Muse models and Meta Model API",
+   "url": "https://dev.meta.ai",
+   "description": "Meta's developer site and API for its Muse family of language, image, video and voice models.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "meta-muse-models-and-meta-model-api"
+  },
+  {
+   "title": "NVIDIA Jetson",
+   "url": "https://developer.nvidia.com/embedded-computing",
+   "description": "NVIDIA's family of embedded computers and developer kits for running AI models on robots and edge devices.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://developer.nvidia.com/embedded-computing",
+    "label": "Visit official site"
+   },
+   "slug": "nvidia-jetson"
+  },
+  {
+   "title": "NVIDIA Isaac GR00T",
+   "url": "https://developer.nvidia.com/isaac/gr00t",
+   "description": "NVIDIA's open foundation models and tools for generalist humanoid robots, turning language and camera input into actions.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://developer.nvidia.com/isaac/gr00t",
+    "label": "Visit official site"
+   },
+   "slug": "nvidia-isaac-gr00t"
+  },
+  {
+   "title": "GPT Image",
+   "url": "https://developers.openai.com/api/docs/models",
+   "description": "OpenAI image generation and editing models available in ChatGPT and through the API.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://developers.openai.com/api/docs/models",
+    "label": "Visit official site"
+   },
+   "slug": "gpt-image"
+  },
+  {
+   "title": "Devin",
+   "url": "https://devin.ai",
+   "description": "Autonomous software engineering agent from Cognition that plans, writes, tests and submits code changes in a cloud workspace.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://devin.ai",
+    "label": "Visit official site"
+   },
+   "slug": "devin"
+  },
+  {
+   "title": "Devin Desktop (formerly Windsurf)",
+   "url": "https://devin.ai/desktop",
+   "description": "Agentic code editor from Cognition, previously called Windsurf, that pairs a local coding agent with the Devin cloud agent.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://devin.ai/desktop",
+    "label": "Visit official site"
+   },
+   "slug": "devin-desktop-formerly-windsurf"
+  },
+  {
+   "title": "VoiceIn",
+   "url": "https://dictanote.co/voicein/",
+   "description": "Chrome extension for dictating text by voice into any web text field.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "voicein"
+  },
+  {
+   "title": "Dify",
+   "url": "https://dify.ai",
+   "description": "Self-hostable platform for building LLM apps and agent workflows visually, with RAG pipelines, model management and observability. `self-hosted`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://dify.ai",
+    "label": "Visit official site"
+   },
+   "slug": "dify"
+  },
+  {
+   "title": "Paperspace (DigitalOcean)",
+   "url": "https://www.digitalocean.com/solutions/paperspace-joins-digitalocean",
+   "description": "GPU cloud acquired by DigitalOcean in 2023; its notebooks and machines continue under DigitalOcean's AI and GPU offerings.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.digitalocean.com/solutions/paperspace-joins-digitalocean",
+    "label": "Visit official site"
+   },
+   "slug": "paperspace-digitalocean"
+  },
+  {
+   "title": "Distill",
+   "url": "https://distill.pub",
+   "description": "Journal of interactive, visual explanations of machine learning research; on hiatus since 2021 with its archive online.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://distill.pub",
+    "label": "Visit official site"
+   },
+   "slug": "distill"
+  },
+  {
+   "title": "DoaCam",
+   "url": "https://doacam.com",
+   "description": "Browser-based AI companion with a 3D avatar that uses the camera and voice for real-time conversation and remembers past chats.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "doacam"
+  },
+  {
+   "title": "Arduino Nicla Vision",
+   "url": "https://docs.arduino.cc/hardware/nicla-vision/",
+   "description": "Small Arduino board with a camera, microphone and motion sensors for low-power machine vision at the edge.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://docs.arduino.cc/hardware/nicla-vision/",
+    "label": "Visit official site"
+   },
+   "slug": "arduino-nicla-vision"
+  },
+  {
+   "title": "Grok API",
+   "url": "https://docs.grok.com",
+   "description": "Developer API for Grok language, image, video and voice models.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "grok-api"
+  },
+  {
+   "title": "Grok Imagine",
+   "url": "https://docs.grok.com/docs/models",
+   "description": "SpaceXAI's image and video generation models, available in Grok and through the Grok API.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://docs.grok.com/docs/models",
+    "label": "Visit official site"
+   },
+   "slug": "grok-imagine"
+  },
+  {
+   "title": "Mistral Studio and API",
+   "url": "https://docs.mistral.ai",
+   "description": "Mistral's developer platform and API for building applications, agents and workflows on its models.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://docs.mistral.ai",
+    "label": "Visit official site"
+   },
+   "slug": "mistral-studio-and-api"
+  },
+  {
+   "title": "OpenClaw security guide",
+   "url": "https://docs.openclaw.ai/security",
+   "description": "Official OpenClaw documentation on hardening and securing an installation.",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://docs.openclaw.ai/security",
+    "label": "Visit official site"
+   },
+   "slug": "openclaw-security-guide"
+  },
+  {
+   "title": "Perplexity API Platform",
+   "url": "https://docs.perplexity.ai",
+   "description": "Perplexity's developer APIs for web-grounded agents, search results and embeddings.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://docs.perplexity.ai",
+    "label": "Visit official site"
+   },
+   "slug": "perplexity-api-platform"
+  },
+  {
+   "title": "Doubao",
+   "url": "https://www.doubao.com",
+   "description": "ByteDance's consumer AI assistant app, widely used in China.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.doubao.com",
+    "label": "Visit official site"
+   },
+   "slug": "doubao"
+  },
+  {
+   "title": "Dreamina",
+   "url": "https://dreamina.capcut.com",
+   "description": "ByteDance's creative app for generating video and images with its Seedance and Seedream models.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://dreamina.capcut.com",
+    "label": "Visit official site"
+   },
+   "slug": "dreamina"
+  },
+  {
+   "title": "Duolingo Max",
+   "url": "https://www.duolingo.com",
+   "description": "Duolingo subscription tier adding conversation practice and answer explanations powered by language models.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.duolingo.com",
+    "label": "Visit official site"
+   },
+   "slug": "duolingo-max"
+  },
+  {
+   "title": "Durable",
+   "url": "https://durable.com",
+   "description": "Generates a small-business website from a short prompt, with built-in CRM, booking and search visibility tools.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://durable.com",
+    "label": "Visit official site"
+   },
+   "slug": "durable"
+  },
+  {
+   "title": "E2B",
+   "url": "https://e2b.dev",
+   "description": "Cloud sandboxes for safely running code generated by AI agents, with open-source SDKs and infrastructure. `open source`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://e2b.dev",
+    "label": "Visit official site"
+   },
+   "slug": "e2b"
+  },
+  {
+   "title": "Ecrett Music",
+   "url": "https://ecrettmusic.com",
+   "description": "Generates royalty-free background music for videos by choosing scene, mood and genre.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "ecrett-music"
+  },
+  {
+   "title": "Edge Impulse",
+   "url": "https://edgeimpulse.com",
+   "description": "Platform for building and optimizing machine learning models for microcontrollers and edge devices.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://edgeimpulse.com",
+    "label": "Visit official site"
+   },
+   "slug": "edge-impulse"
+  },
+  {
+   "title": "GitHub Student Developer Pack",
+   "url": "https://education.github.com/pack",
+   "description": "Bundle for verified students that includes GitHub Pro, a student tier of GitHub Copilot and partner offers for cloud and developer tools.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://education.github.com/pack",
+    "label": "Visit official site"
+   },
+   "slug": "github-student-developer-pack"
+  },
+  {
+   "title": "MicroMasters Program in Artificial Intelligence (ColumbiaX, edX)",
+   "url": "https://www.edx.org/micromasters/artificial-intelligence",
+   "description": "Columbia University's graduate-level course series on AI, machine learning, robotics and animation.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.edx.org/micromasters/artificial-intelligence",
+    "label": "Visit official site"
+   },
+   "slug": "micromasters-program-in-artificial-intelligence-columbiax-edx"
+  },
+  {
+   "title": "EKHOS AI",
+   "url": "https://ekhos.ai",
+   "description": "Transcribes audio and video files and live recordings, with a built-in proofreading editor.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "ekhos-ai"
+  },
+  {
+   "title": "Elai",
+   "url": "https://elai.io",
+   "description": "Generates training and explainer videos with AI avatars and voices from text; part of Panopto.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "elai"
+  },
+  {
+   "title": "ElevenLabs",
+   "url": "https://elevenlabs.io",
+   "description": "Speech synthesis platform for text-to-speech, voice cloning, dubbing and conversational voice agents, with an API.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "elevenlabs"
+  },
+  {
+   "title": "Elicit",
+   "url": "https://elicit.com",
+   "description": "Finds academic papers and extracts data into tables to support literature and systematic reviews.",
+   "category": "AI Search & Research",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://elicit.com",
+    "label": "Visit official site"
+   },
+   "slug": "elicit"
+  },
+  {
+   "title": "Data Mining: Concepts and Techniques",
+   "url": "https://www.elsevier.com/books/data-mining/han/978-0-12-381479-1",
+   "description": "Jiawei Han, Micheline Kamber, Jian Pei \u2014 Textbook on data mining concepts, algorithms and applications.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.elsevier.com/books/data-mining/han/978-0-12-381479-1",
+    "label": "Visit official site"
+   },
+   "slug": "data-mining-concepts-and-techniques"
+  },
+  {
+   "title": "Endel",
+   "url": "https://endel.io",
+   "description": "Generates personalized soundscapes for focus, relaxation and sleep that adapt to time of day and activity.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "endel"
+  },
+  {
+   "title": "Epoch AI Benchmarks",
+   "url": "https://epoch.ai/benchmarks",
+   "description": "Database of benchmark results for leading AI models, combining evaluations Epoch runs itself with external data.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://epoch.ai/benchmarks",
+    "label": "Visit official site"
+   },
+   "slug": "epoch-ai-benchmarks"
+  },
+  {
+   "title": "ERNIE",
+   "url": "https://ernie.baidu.com",
+   "description": "Baidu's assistant and foundation model family, focused on Chinese-language and multimodal use.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ernie.baidu.com",
+    "label": "Visit official site"
+   },
+   "slug": "ernie"
+  },
+  {
+   "title": "Espressif ESP32-S3",
+   "url": "https://www.espressif.com/en/products/socs/esp32-s3",
+   "description": "Low-cost Wi-Fi and Bluetooth microcontroller with vector instructions for small on-device ML models.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.espressif.com/en/products/socs/esp32-s3",
+    "label": "Visit official site"
+   },
+   "slug": "espressif-esp32-s3"
+  },
+  {
+   "title": "Evaligo",
+   "url": "https://www.evaligo.com",
+   "description": "Visual no-code builder for multi-step AI workflows with prompt testing across models and deployment as APIs or embeddable apps.",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.evaligo.com",
+    "label": "Visit official site"
+   },
+   "slug": "evaligo"
+  },
+  {
+   "title": "Even Realities G2",
+   "url": "https://www.evenrealities.com/smart-glasses",
+   "description": "Camera-free smart glasses with an in-lens display for AI prompts, live translation, teleprompting and notifications.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.evenrealities.com/smart-glasses",
+    "label": "Visit official site"
+   },
+   "slug": "even-realities-g2"
+  },
+  {
+   "title": "Exa",
+   "url": "https://exa.ai",
+   "description": "Web search API designed for AI applications and agents, returning full page content and semantic matches.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://exa.ai",
+    "label": "Visit official site"
+   },
+   "slug": "exa"
+  },
+  {
+   "title": "Tool Name",
+   "url": "https://example.com",
+   "description": "One sentence saying what it does and for whom.",
+   "category": "How to add an entry",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://example.com",
+    "label": "Visit official site"
+   },
+   "slug": "tool-name"
+  },
+  {
+   "title": "AI Experiments with Google",
+   "url": "https://experiments.withgoogle.com/collection/ai",
+   "description": "Google's showcase of small interactive experiments demonstrating machine learning in art, music and language.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://experiments.withgoogle.com/collection/ai",
+    "label": "Visit official site"
+   },
+   "slug": "ai-experiments-with-google"
+  },
+  {
+   "title": "FaceApp",
+   "url": "https://www.faceapp.com",
+   "description": "Mobile app for editing portraits with face filters, retouching and age or hairstyle changes.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.faceapp.com",
+    "label": "Visit official site"
+   },
+   "slug": "faceapp"
+  },
+  {
+   "title": "Factory (Droids)",
+   "url": "https://factory.ai",
+   "description": "Enterprise platform of coding agents called Droids that handle tasks across the terminal, IDE and team workflows.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://factory.ai",
+    "label": "Visit official site"
+   },
+   "slug": "factory-droids"
+  },
+  {
+   "title": "fal",
+   "url": "https://fal.ai",
+   "description": "Inference platform specialized in generative media, serving image, video and audio models through fast APIs.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://fal.ai",
+    "label": "Visit official site"
+   },
+   "slug": "fal"
+  },
+  {
+   "title": "Fathom",
+   "url": "https://fathom.video",
+   "description": "Meeting assistant that records, transcribes, highlights and summarizes calls.",
+   "category": "Productivity & Collaboration",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://fathom.video",
+    "label": "Visit official site"
+   },
+   "slug": "fathom"
+  },
+  {
+   "title": "Figma Make",
+   "url": "https://www.figma.com/make/",
+   "description": "Figma's prompt-to-prototype tool that turns descriptions and designs into working interactive apps.",
+   "category": "Design & Creative Tools",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.figma.com/make/",
+    "label": "Visit official site"
+   },
+   "slug": "figma-make"
+  },
+  {
+   "title": "Figure AI",
+   "url": "https://www.figure.ai",
+   "description": "Robotics company building general-purpose humanoid robots for industrial and household work.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.figure.ai",
+    "label": "Visit official site"
+   },
+   "slug": "figure-ai"
+  },
+  {
+   "title": "Fin (Intercom)",
+   "url": "https://fin.ai",
+   "description": "Customer service agent that resolves support queries across chat, email, messaging and voice.",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "fin-intercom"
+  },
+  {
+   "title": "Firecrawl",
+   "url": "https://www.firecrawl.dev",
+   "description": "API and open-source crawler that turns websites into clean Markdown or structured data for LLM applications and agents. `open source`",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.firecrawl.dev",
+    "label": "Visit official site"
+   },
+   "slug": "firecrawl"
+  },
+  {
+   "title": "Fireflies.ai",
+   "url": "https://fireflies.ai",
+   "description": "Meeting assistant that joins calls to record, transcribe and summarize them, with searchable transcripts.",
+   "category": "Productivity & Collaboration",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://fireflies.ai",
+    "label": "Visit official site"
+   },
+   "slug": "fireflies-ai"
+  },
+  {
+   "title": "Adobe Firefly",
+   "url": "https://firefly.adobe.com",
+   "description": "Adobe's generative image, video and audio app, also built into Photoshop and other Creative Cloud tools.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://firefly.adobe.com",
+    "label": "Visit official site"
+   },
+   "slug": "adobe-firefly"
+  },
+  {
+   "title": "Firework",
+   "url": "https://firework.com",
+   "description": "Video commerce platform offering shoppable short video, livestream shopping and AI sales assistants for retail websites.",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://firework.com",
+    "label": "Visit official site"
+   },
+   "slug": "firework"
+  },
+  {
+   "title": "Fireworks AI",
+   "url": "https://fireworks.ai",
+   "description": "Inference cloud for serving and fine-tuning open-weight language, image and audio models at low latency.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://fireworks.ai",
+    "label": "Visit official site"
+   },
+   "slug": "fireworks-ai"
+  },
+  {
+   "title": "FlexClip",
+   "url": "https://www.flexclip.com",
+   "description": "Online video maker with templates plus AI text-to-video, script, subtitle and voiceover tools.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "flexclip"
+  },
+  {
+   "title": "Fliki",
+   "url": "https://fliki.ai",
+   "description": "Turns scripts, blog posts and slides into narrated videos using AI voices and stock or generated media.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "fliki"
+  },
+  {
+   "title": "Flixier",
+   "url": "https://flixier.com",
+   "description": "Browser-based video editor with automatic subtitles, translation and enhancement tools.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://flixier.com",
+    "label": "Visit official site"
+   },
+   "slug": "flixier"
+  },
+  {
+   "title": "Google Flow Music",
+   "url": "https://flowmusic.app",
+   "description": "Google Labs music creation tool, formerly Riffusion and ProducerAI, that generates and edits songs through a chat-style interface.",
+   "category": "Audio, Music & Voice",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "google-flow-music"
+  },
+  {
+   "title": "FontVibe",
+   "url": "https://fontvibe.ai",
+   "description": "Text effect generator that renders styled lettering as high-resolution PNG images with optional transparent backgrounds.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://fontvibe.ai",
+    "label": "Visit official site"
+   },
+   "slug": "fontvibe"
+  },
+  {
+   "title": "Fotor AI Photo Editor",
+   "url": "https://www.fotor.com",
+   "description": "Online photo editor and design tool with one-tap enhancement, background removal and image generation.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.fotor.com",
+    "label": "Visit official site"
+   },
+   "slug": "fotor-ai-photo-editor"
+  },
+  {
+   "title": "Framer",
+   "url": "https://www.framer.com",
+   "description": "Visual website builder with AI page generation, translation and text rewriting.",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.framer.com",
+    "label": "Visit official site"
+   },
+   "slug": "framer"
+  },
+  {
+   "title": "Free AI Tools JP",
+   "url": "https://free-ai-tools.jp",
+   "description": "Japanese-language collection of browser-based AI tools for text, images, transcription and contract review.",
+   "category": "Directories, Communities & Resources",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://free-ai-tools.jp",
+    "label": "Visit official site"
+   },
+   "slug": "free-ai-tools-jp"
+  },
+  {
+   "title": "Free Tegami Tools JP",
+   "url": "https://free-tegami-tools.jp",
+   "description": "Japanese-language AI writing tools for ceremonial and business correspondence such as speeches, greetings and letters.",
+   "category": "Writing & Content",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://free-tegami-tools.jp",
+    "label": "Visit official site"
+   },
+   "slug": "free-tegami-tools-jp"
+  },
+  {
+   "title": "Domain Generator",
+   "url": "https://freedomaingenerator.com",
+   "description": "Suggests domain names from a description and checks availability and registrar prices.",
+   "category": "Productivity & Collaboration",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://freedomaingenerator.com",
+    "label": "Visit official site"
+   },
+   "slug": "domain-generator"
+  },
+  {
+   "title": "Friend",
+   "url": "https://www.friend.com",
+   "description": "Wearable pendant that listens throughout the day and converses as an always-on AI companion.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.friend.com",
+    "label": "Visit official site"
+   },
+   "slug": "friend"
+  },
+  {
+   "title": "Future Tools",
+   "url": "https://www.futuretools.io",
+   "description": "Searchable directory of AI tools with news and a newsletter, curated by Matt Wolfe.",
+   "category": "Directories, Communities & Resources",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.futuretools.io",
+    "label": "Visit official site"
+   },
+   "slug": "future-tools"
+  },
+  {
+   "title": "Gamma",
+   "url": "https://gamma.app",
+   "description": "Generates presentations, documents and simple websites from a prompt or outline.",
+   "category": "Productivity & Collaboration",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://gamma.app",
+    "label": "Visit official site"
+   },
+   "slug": "gamma"
+  },
+  {
+   "title": "GANPaint Studio",
+   "url": "https://ganpaint.io",
+   "description": "MIT-IBM research demo for adding or removing objects such as trees and doors in photos by editing GAN neurons.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://ganpaint.io",
+    "label": "Visit official site"
+   },
+   "slug": "ganpaint-studio"
+  },
+  {
+   "title": "Google Gemini",
+   "url": "https://gemini.google.com",
+   "description": "Google's AI assistant for chat, research, image and video creation, integrated with Google apps and services.",
+   "category": "AI Assistants & Chatbots",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://gemini.google.com",
+    "label": "Visit official site"
+   },
+   "slug": "google-gemini"
+  },
+  {
+   "title": "Nano Banana (Gemini image models)",
+   "url": "https://gemini.google/overview/image-generation/",
+   "description": "Google's image generation and editing models, available in the Gemini app and Gemini API.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://gemini.google/overview/image-generation/",
+    "label": "Visit official site"
+   },
+   "slug": "nano-banana-gemini-image-models"
+  },
+  {
+   "title": "Gemini Omni",
+   "url": "https://gemini.google/overview/video-generation/",
+   "description": "Google's video generation and conversational video editing model, available in the Gemini app and Gemini API.",
+   "category": "Video Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://gemini.google/overview/video-generation/",
+    "label": "Visit official site"
+   },
+   "slug": "gemini-omni"
+  },
+  {
+   "title": "Google AI Pro for Students",
+   "url": "https://gemini.google/students/",
+   "description": "Time-limited Google offer giving verified college students a year of its paid AI plan, including Gemini, NotebookLM and extra storage.",
+   "category": "Education & Learning",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://gemini.google/students/",
+    "label": "Visit official site"
+   },
+   "slug": "google-ai-pro-for-students"
+  },
+  {
+   "title": "Gemini Omni Prompts",
+   "url": "https://geminiomniprompts.org",
+   "description": "Unofficial prompt library with source-cited examples for Google's Gemini Omni video model.",
+   "category": "Directories, Communities & Resources",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://geminiomniprompts.org",
+    "label": "Visit official site"
+   },
+   "slug": "gemini-omni-prompts"
+  },
+  {
+   "title": "Gemma",
+   "url": "https://gemma.ai",
+   "description": "Family of open-weight models from Google designed to run on laptops, phones and single GPUs. `open source` `self-hosted`",
+   "category": "Open-Source & Local AI",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://gemma.ai",
+    "label": "Visit official site"
+   },
+   "slug": "gemma"
+  },
+  {
+   "title": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org",
+   "description": "Community project publishing the OWASP Top 10 for LLM Applications, a Top 10 for agentic applications and related guidance.",
+   "category": "Security, Safety & Detection",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://genai.owasp.org",
+    "label": "Visit official site"
+   },
+   "slug": "owasp-genai-security-project"
+  },
+  {
+   "title": "Generated Photos",
+   "url": "https://generated.photos",
+   "description": "Library and generator of synthetic human faces and full-body images for design, testing and research.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://generated.photos",
+    "label": "Visit official site"
+   },
+   "slug": "generated-photos"
+  },
+  {
+   "title": "Generrated",
+   "url": "https://generrated.com",
+   "description": "Visual grid comparing how DALL-E 2 renders different prompt styles and modifiers.",
+   "category": "Image Generation & Editing",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://generrated.com",
+    "label": "Visit official site"
+   },
+   "slug": "generrated"
+  },
+  {
+   "title": "GEOScore",
+   "url": "https://geoscoreai.com",
+   "description": "Scans a website with technical checks for how well it can be read and cited by AI search engines.",
+   "category": "Writing & Content",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://geoscoreai.com",
+    "label": "Visit official site"
+   },
+   "slug": "geoscore"
+  },
+  {
+   "title": "Gestell",
+   "url": "https://gestell.ai",
+   "description": "Converts unstructured data into structured, searchable databases for retrieval by AI applications.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://gestell.ai",
+    "label": "Visit official site"
+   },
+   "slug": "gestell"
+  },
+  {
+   "title": "BurnRate",
+   "url": "https://getburnrate.io",
+   "description": "Local-first analytics for AI coding spend across tools such as Claude Code, Cursor, Codex and Copilot.",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://getburnrate.io",
+    "label": "Visit official site"
+   },
+   "slug": "burnrate"
+  },
+  {
+   "title": "Liner",
+   "url": "https://getliner.com",
+   "description": "AI search engine for students and researchers with cited answers and a browser extension for highlighting pages.",
+   "category": "AI Search & Research",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://getliner.com",
+    "label": "Visit official site"
+   },
+   "slug": "liner"
+  },
+  {
+   "title": "Off Grid AI Desktop",
+   "url": "https://getoffgridai.co/desktop",
+   "description": "Open-source desktop app that runs LLM chat, image generation, Whisper dictation and personal-memory RAG fully on-device. `open source` `self-hosted`",
+   "category": "Open-Source & Local AI",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://getoffgridai.co/desktop",
+    "label": "Visit official site"
+   },
+   "slug": "off-grid-ai-desktop"
+  },
+  {
+   "title": "GetPaperFast",
+   "url": "https://www.getpaperfast.com",
+   "description": "Summarizes research papers and exports the summaries in multiple languages.",
+   "category": "AI Search & Research",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.getpaperfast.com",
+    "label": "Visit official site"
+   },
+   "slug": "getpaperfast"
+  },
+  {
+   "title": "Soda",
+   "url": "https://getsoda.app",
+   "description": "Knowledge layer for customer-facing teams that builds a shared memory from calls, apps and conversations.",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://getsoda.app",
+    "label": "Visit official site"
+   },
+   "slug": "soda"
+  },
+  {
+   "title": "Ghost Robotics Vision 60",
+   "url": "https://www.ghostrobotics.io/vision60",
+   "description": "Ruggedized quadruped robot built for defense, security and outdoor industrial use in harsh terrain.",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://www.ghostrobotics.io/vision60",
+    "label": "Visit official site"
+   },
+   "slug": "ghost-robotics-vision-60"
+  },
+  {
+   "title": "Cate",
+   "url": "https://github.com/0-AI-UG/cate",
+   "description": "Open-source desktop IDE that arranges editors, terminals, browsers and coding-agent panels on an infinite zoomable canvas. `open source`",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/0-AI-UG/cate",
+    "label": "Visit official site"
+   },
+   "slug": "cate"
+  },
+  {
+   "title": "Aural",
+   "url": "https://github.com/1146345502/aural-oss",
+   "description": "Open-source, self-hostable AI interview platform for voice, chat and video interviews with adaptive follow-ups and automated reports. `open source` `self-hosted`",
+   "category": "Data, Analytics & Business",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "aural"
+  },
+  {
+   "title": "goose",
+   "url": "https://github.com/aaif-goose/goose",
+   "description": "Open-source, extensible local agent for coding and automation tasks, governed by the Linux Foundation's Agentic AI Foundation. `open source`",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/aaif-goose/goose",
+    "label": "Visit official site"
+   },
+   "slug": "goose"
+  },
+  {
+   "title": "Agent Zero",
+   "url": "https://github.com/agent0ai/agent-zero",
+   "description": "Open-source agent framework that runs in a Docker container with a Linux environment, memory, tools and multi-agent cooperation. `open source` `self-hosted`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/agent0ai/agent-zero",
+    "label": "Visit official site"
+   },
+   "slug": "agent-zero"
+  },
+  {
+   "title": "CAJAL / PaperClaw",
+   "url": "https://github.com/Agnuxo1/CAJAL",
+   "description": "Open-weight 4B and 9B models tuned for drafting scientific papers locally, distributed in GGUF format for Ollama. `open source` `self-hosted`",
+   "category": "Open-Source & Local AI",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/Agnuxo1/CAJAL",
+    "label": "Visit official site"
+   },
+   "slug": "cajal-paperclaw"
+  },
+  {
+   "title": "Vox Director",
+   "url": "https://github.com/Alisa0808/vox-director",
+   "description": "Agent skill that turns a topic into a paper-collage explainer video with script, artwork, motion, voice-over and captions; needs an Atlas Cloud API key. `open source`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": "ElevenLabs",
+    "offer_url": "https://try.elevenlabs.io/5xzncktwaquj",
+    "label": "Generate AI Voiceovers with ElevenLabs"
+   },
+   "slug": "vox-director"
+  },
+  {
+   "title": "claude-plugins-official",
+   "url": "https://github.com/anthropics/claude-plugins-official",
+   "description": "Anthropic-maintained directory of plugins for Claude Code, including commands, agents, skills and MCP servers.",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/anthropics/claude-plugins-official",
+    "label": "Visit official site"
+   },
+   "slug": "claude-plugins-official"
+  },
+  {
+   "title": "Open Duck Mini",
+   "url": "https://github.com/apirrone/Open_Duck_Mini",
+   "description": "3D-printable miniature biped inspired by Disney's BDX droid, taught to walk with reinforcement learning. `open source`",
+   "category": "Hardware & Robotics",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/apirrone/Open_Duck_Mini",
+    "label": "Visit official site"
+   },
+   "slug": "open-duck-mini"
+  },
+  {
+   "title": "OpenRabbit",
+   "url": "https://github.com/aryanbrite/openrabbit",
+   "description": "Self-hosted AI reviewer for GitHub pull requests that runs inside GitHub Actions. `open source` `self-hosted`",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/aryanbrite/openrabbit",
+    "label": "Visit official site"
+   },
+   "slug": "openrabbit"
+  },
+  {
+   "title": "Roundtable",
+   "url": "https://github.com/askbudi/roundtable",
+   "description": "MCP server that lets one coding assistant delegate tasks to others such as Claude Code, Cursor and Codex. `open source`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/askbudi/roundtable",
+    "label": "Visit official site"
+   },
+   "slug": "roundtable"
+  },
+  {
+   "title": "Atomic Agent",
+   "url": "https://github.com/AtomicBot-ai/atomic-agent",
+   "description": "Command-line and terminal-UI coding agent that runs open-weight models locally through llama.cpp, with MCP support and local memory. `open source` `self-hosted`",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/AtomicBot-ai/atomic-agent",
+    "label": "Visit official site"
+   },
+   "slug": "atomic-agent"
+  },
+  {
+   "title": "Stable Diffusion web UI (AUTOMATIC1111)",
+   "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+   "description": "Browser interface for running Stable Diffusion locally, with text-to-image, image-to-image, inpainting and an extension ecosystem. `open source` `self-hosted`",
+   "category": "Open-Source & Local AI",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "label": "Visit official site"
+   },
+   "slug": "stable-diffusion-web-ui-automatic1111"
+  },
+  {
+   "title": "LiteLLM",
+   "url": "https://github.com/BerriAI/litellm",
+   "description": "Open-source Python SDK and proxy server that exposes many model providers behind one OpenAI-compatible interface. `open source` `self-hosted`",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/BerriAI/litellm",
+    "label": "Visit official site"
+   },
+   "slug": "litellm"
+  },
+  {
+   "title": "Hexis",
+   "url": "https://github.com/Bevel-Software/Hexis",
+   "description": "Git-backed platform for managing and sharing skills, tools and context across AI agents through a remote MCP server. `open source` `self-hosted`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/Bevel-Software/Hexis",
+    "label": "Visit official site"
+   },
+   "slug": "hexis"
+  },
+  {
+   "title": "Browser Use",
+   "url": "https://github.com/browser-use/browser-use",
+   "description": "Open-source Python library that lets LLM agents control a web browser to navigate pages and complete tasks. `open source`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/browser-use/browser-use",
+    "label": "Visit official site"
+   },
+   "slug": "browser-use"
+  },
+  {
+   "title": "Antigravity Link",
+   "url": "https://github.com/cafeTechne/antigravity-link-extension",
+   "description": "Extension that mirrors Google Antigravity chat sessions to a phone and exposes a local HTTP API and MCP tools. `open source`",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/cafeTechne/antigravity-link-extension",
+    "label": "Visit official site"
+   },
+   "slug": "antigravity-link"
+  },
+  {
+   "title": "Dorothy",
+   "url": "https://github.com/Charlie85270/Dorothy",
+   "description": "Desktop app for running several AI coding agents in parallel with automations and a Kanban board. `open source`",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/Charlie85270/Dorothy",
+    "label": "Visit official site"
+   },
+   "slug": "dorothy"
+  },
+  {
+   "title": "Loom (ClickHouse)",
+   "url": "https://github.com/ClickHouse/loom",
+   "description": "Self-hosted MCP server from ClickHouse that gives coding agents shared memory, document search and a code index. `open source` `self-hosted`",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/ClickHouse/loom",
+    "label": "Visit official site"
+   },
+   "slug": "loom-clickhouse"
+  },
+  {
+   "title": "Moltworker",
+   "url": "https://github.com/cloudflare/moltworker",
+   "description": "Cloudflare's proof of concept for running OpenClaw in a Workers sandbox container instead of on local hardware. `open source`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/cloudflare/moltworker",
+    "label": "Visit official site"
+   },
+   "slug": "moltworker"
+  },
+  {
+   "title": "DeepEval",
+   "url": "https://github.com/confident-ai/deepeval",
+   "description": "Open-source Python framework for unit-testing LLM outputs with ready-made and custom evaluation metrics. `open source`",
+   "category": "LLMOps & Infrastructure",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/confident-ai/deepeval",
+    "label": "Visit official site"
+   },
+   "slug": "deepeval"
+  },
+  {
+   "title": "BGPT MCP",
+   "url": "https://github.com/connerlambden/bgpt-mcp",
+   "description": "MCP server that lets AI assistants search scientific papers and retrieve structured experimental data from full texts.",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/connerlambden/bgpt-mcp",
+    "label": "Visit official site"
+   },
+   "slug": "bgpt-mcp"
+  },
+  {
+   "title": "OrcaCode Review",
+   "url": "https://github.com/Continuum-AI-Corp/orca-code-review",
+   "description": "GitHub Action that posts AI review findings inline on pull requests and can fail the check on high-severity issues. `open source`",
+   "category": "Coding & Development",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/Continuum-AI-Corp/orca-code-review",
+    "label": "Visit official site"
+   },
+   "slug": "orcacode-review"
+  },
+  {
+   "title": "OrcaReplay",
+   "url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+   "description": "Local proxy that records a coding-agent session and replays it offline or forks it onto another model from a checkpoint. `open source` `self-hosted`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+    "label": "Visit official site"
+   },
+   "slug": "orcareplay"
+  },
+  {
+   "title": "Deforum Stable Diffusion",
+   "url": "https://github.com/deforum-art/deforum-stable-diffusion",
+   "description": "Open-source notebooks and scripts for generating keyframed animations with Stable Diffusion. `open source` `self-hosted`",
+   "category": "Open-Source & Local AI",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/deforum-art/deforum-stable-diffusion",
+    "label": "Visit official site"
+   },
+   "slug": "deforum-stable-diffusion"
+  },
+  {
+   "title": "OmniRoute",
+   "url": "https://github.com/diegosouzapw/OmniRoute",
+   "description": "Self-hostable AI gateway with cascading fallback and load balancing across OpenAI, Anthropic, Google and local model providers.",
+   "category": "Foundation Models & APIs",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/diegosouzapw/OmniRoute",
+    "label": "Visit official site"
+   },
+   "slug": "omniroute"
+  },
+  {
+   "title": "Product Manager Skills",
+   "url": "https://github.com/Digidai/product-manager-skills",
+   "description": "Community skill pack with product-management workflows for AI agents. `open source`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/Digidai/product-manager-skills",
+    "label": "Visit official site"
+   },
+   "slug": "product-manager-skills"
+  },
+  {
+   "title": "Rakazo",
+   "url": "https://github.com/elie222/rakazo",
+   "description": "Self-hostable platform for persistent bots, each with its own memory, scheduled routines, connected apps and sandboxed computer. `open source` `self-hosted`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/elie222/rakazo",
+    "label": "Visit official site"
+   },
+   "slug": "rakazo"
+  },
+  {
+   "title": "Open a pull request",
+   "url": "https://github.com/eudk/awesome-ai-tools/compare",
+   "description": "that adds one line and fill in the template.",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/eudk/awesome-ai-tools/compare",
+    "label": "Visit official site"
+   },
+   "slug": "open-a-pull-request"
+  },
+  {
+   "title": "Open an issue",
+   "url": "https://github.com/eudk/awesome-ai-tools/issues",
+   "description": "describing the problem.",
+   "category": "Fixing or removing entries",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/eudk/awesome-ai-tools/issues",
+    "label": "Visit official site"
+   },
+   "slug": "open-an-issue"
+  },
+  {
+   "title": "skill-optimizer",
+   "url": "https://github.com/fastxyz/skill-optimizer",
+   "description": "CLI that benchmarks SKILL.md guidance against several models and iteratively rewrites it to improve tool-call accuracy. `open source`",
+   "category": "Agents & Automation",
+   "affiliate": {
+    "program": null,
+    "offer_url": "https://github.com/fastxyz/skill-optimizer",
+    "label": "Visit official site"
+   },
+   "slug": "skill-optimizer"
+  }
+ ]
+}
